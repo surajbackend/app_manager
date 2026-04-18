@@ -22,7 +22,7 @@
                     <img 
                         id="btn_profile" 
                         class="profile" 
-                        src="{{ auth()->user()->profile_photo_path }}" 
+                        src="{{ asset('storage/' . auth()->user()->profile_photo_path) }}" 
                     >
                 </div>
                 <p style="padding:0.5rem;">{{ auth()->user()->name }}</p>
@@ -33,7 +33,7 @@
         <div class="profile_controls">
 
             <div class="view_profile">
-                <a href="{{ route('user.profile') }}">
+                <a href="{{ route('profile.show') }}">
                     <button>
                         <img src="{{ asset('/images/dashboard/view_profile.svg') }}" alt="">
                     </button>

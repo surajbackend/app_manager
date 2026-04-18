@@ -30,7 +30,7 @@ Route::middleware([
     // Profile
     Route::get('user/profile', function () {
         return view('profile');
-    })->name('user.profile');
+    })->name('profile.show');
 
     // Dashboard
     Route::get('/dashboard', [Controller::class, 'dashboard'])->name('dashboard');

@@ -150,10 +150,17 @@
         .yesclikBtn:hover {
             background: #111827 !important;
         }
-
-        /* Hide close icon */
         .popuClsIcon {
             display: none !important;
+        }
+        button.bg-white {
+            background-color: #000 !important;
+            color: #fff;
+            border: 1px solid #ccc;
+            padding: 10px 20px;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            cursor: pointer;
         }
     </style>
 
