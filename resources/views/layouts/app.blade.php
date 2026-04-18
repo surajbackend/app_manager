@@ -1,0 +1,1 @@
+@include('layouts.base_app')

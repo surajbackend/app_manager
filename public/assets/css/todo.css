@@ -1,0 +1,1030 @@
+.todo_wrapper {
+    margin: 1.5rem 0 0;
+}
+
+.todo_title h2 span {
+    padding: 5px 8px;
+}
+
+.todo_box {
+    gap: 1rem;
+    overflow-x: auto;
+    justify-content: space-between;
+}
+
+.todo_list_body {
+    width: 303px;
+    height: 100%;
+    position:relative
+}
+
+.todo_body {
+    background: #f6f6f6;
+    padding: 8px;
+    height: 500px;
+    overflow-y: auto;
+}
+
+.todo_head {
+    padding: 10px 10px;
+    background: #1c2224;
+    margin-bottom: .6rem;
+    color: #fff;
+    position: sticky;
+}
+
+.todo_head h5 {
+    font-size: 14px;
+    color: #fff;
+    font-weight: 500;
+    margin: 0;
+}
+
+.todo_head h5 span {
+    margin-left: 2px;
+    color: #d0dced;
+}
+
+.todo_list_box {
+    margin-bottom: .5rem;
+}
+
+.todo_list_box h6 {
+    font-size: 15px;
+    color: #303030;
+}
+
+.todo_list_box {
+    padding: 10px 10px;
+    background: #fff;
+    cursor: grab;
+}
+
+.create_list h6 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #373857;
+}
+
+.profile {
+    font-size: 10px;
+    width: 23px;
+    height: 23px;
+    background: #000;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 50%;
+}
+
+.todo_detail span {
+    font-size: 12px;
+    margin-left: 6px;
+    color: #000;
+    font-weight: 600;
+}
+
+.date {
+    font-size: 12px;
+    color: #575858;
+}
+
+/* POPUP CSS START FROM HERE  */
+
+button.close_popup {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+}
+
+.create_todo_popup,.todo_view_modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0 0 0 / 50%);
+    z-index: 9;
+    transition: transform .3s linear;
+
+}
+
+.create_todo_popup.active {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+}
+
+.todo_view_modal.active{
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+}
+
+.create_wrapper {
+    background: #fff;
+    padding: 20px;
+    box-shadow: 1px 2px 11px rgba(0 0 0 / 7%);
+    transition: transform .3s linear;
+    max-width: 480px;
+    width: 100%;
+}
+
+.create_list li {
+    margin-bottom: 8px;
+}
+
+.create_list li label {
+    font-size: 12px;
+}
+
+/* .create_list input  */
+.form-control,
+.form-select {
+    font-size: 14px;
+    border-radius: 0;
+    width: 100%;
+    background: #fff;
+}
+
+.form-select {
+    border: 1px solid #d9dfe7;
+    height: calc(1.5em + 0.874rem + 2px);
+    padding: 0.437rem 0.75rem;
+}
+
+.create_list input::placeholder,
+.form-select option,
+.form-select::placeholder,
+.form-select option::placeholder {
+    font-size: 12px;
+}
+
+.todo_list_box p {
+    font-size: 12px;
+    color: #575858;
+    margin: 0;
+}
+
+.add_todo,
+.update_todo,
+.cancel_todo {
+    font-size: 14px;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 3px;
+}
+
+.add_todo,
+.update_todo {
+    background-color: #373857;
+    color: #fff;
+    margin-left: 10px;
+}
+
+/* Calendar Event CSS */
+
+#eventCalendar{
+    height: 600px;
+}
+
+.fc .fc-scrollgrid-sync-inner .fc-col-header-cell-cushion {
+    display: block;
+    padding: 2px 4px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+}
+
+.fc .fc-scrollgrid-sync-inner .fc-daygrid-day-number {
+    padding: 10px 16px 4px 4px;
+    position: relative;
+    z-index: 4;
+    color: #1c2224;
+    text-decoration: none;
+}
+
+.fc-daygrid-day-frame.fc-scrollgrid-sync-inner:focus-visible {
+    background: #000;
+}
+
+.fc-direction-ltr .fc-daygrid-event.fc-event-end .fc-daygrid-event-dot{
+    border: calc(var(--fc-daygrid-event-dot-width) / 2) solid #ffffff;
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+    background-color: #0080001c !important;
+}
+
+button.create_event i {
+    margin-right: 8px;
+}
+
+button.create_event {
+    background: #1c2224;
+    padding: 8px 30px;
+    border: 1px solid;
+    color: #fff;
+    border-radius: 3px;
+}
+
+.fc-daygrid-event {
+    background-color: #1c2224 !important;
+    border: none;
+    color: white !important;
+}
+
+.create_event_popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 9;
+}
+
+.todo_detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.action-buttons {
+    text-align: right;
+    margin-top: 10px;
+}
+
+/* CHECKBOX CSS START FROM HERE  */
+
+/* CHECKBOX CSS  START FROM HERE */
+
+.year-picker-box.checkboxDropDownBox .cstmDropdownBtn {
+    width: 167px;
+    max-width: 167px;
+}
+
+.cstmDropdownMenu ul.list-unstyled.checkboxDropDown li {
+    padding-bottom: 2px;
+    margin-bottom: 14px;
+}
+
+.cstmDropdownMenu ul.list-unstyled.checkboxDropDown li:last-child{
+    margin-bottom: 0;
+}
+
+.checkbox-wrapper-4 * {
+    box-sizing: border-box;
+}
+
+.checkbox-wrapper-4 .cbx {
+    -webkit-user-select: none;
+    user-select: none;
+    cursor: pointer;
+    padding: 2px 0px;
+    transition: all 0.2s ease;
+    display: inline-block;
+    margin-bottom: 0;
+}
+
+.checkbox-wrapper-4 .cbx:not(:last-child) {
+    margin-right: 6px;
+}
+
+.checkbox-wrapper-4 .cbx span {
+    float: left;
+    vertical-align: middle;
+    transform: translate3d(0, 0, 0);
+}
+
+.checkbox-wrapper-4 .cbx span:first-child {
+    position: relative;
+    width: 17px;
+    height: 17px;
+    border-radius: 3px;
+    transform: scale(1);
+    border: 1px solid #cccfdb;
+    transition: all 0.2sease;
+    box-shadow: 0 1px 1px rgba(0, 16, 75, 0.05);
+}
+
+.checkbox-wrapper-4 .cbx span:first-child svg {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 12px;
+    stroke-dashoffset: 16px;
+    transition: all 0.3sease;
+    transition-delay: 0.1s;
+    transform: translate3d(0, 0, 0);
+}
+
+.checkbox-wrapper-4 .cbx span:last-child {
+    padding-left: 6px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 17px;
+    letter-spacing: 0px;
+}
+
+.checkbox-wrapper-4 .cbx:hover span:first-child {
+    border-color: #363D47;
+}
+
+.checkbox-wrapper-4 .inp-cbx {
+    position: absolute;
+    visibility: hidden;
+}
+
+.checkbox-wrapper-4 .inp-cbx:checked+.cbx span:first-child {
+    background: #363D47;
+    border-color: #363D47;
+    animation: wave-4 0.4s ease;
+}
+
+.checkbox-wrapper-4 .inp-cbx:checked+.cbx span:first-child svg {
+    stroke-dashoffset: 0;
+}
+
+.checkbox-wrapper-4 .inline-svg {
+    position: absolute;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+.delete_event i{
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.fc .fc-timegrid-col-frame .fc-v-event {
+    background-color: #000000;
+    border: 1px solid #000000;
+}
+
+.fc .fc-scrollgrid-sync-inner .fc-col-header-cell-cushion:hover{
+    color:white
+}
+
+.create_list .error-message.text-danger {
+    font-size: 12px;
+    font-weight: 400;
+    word-spacing: 1px;
+    margin-top: 3px;
+}
+
+#eventCalendar table.fc-scrollgrid.fc-scrollgrid-liquid thead:first-child tr th .fc-scroller-harness .fc-scroller{
+    overflow: hidden !important;
+}
+
+#eventCalendar table.fc-scrollgrid.fc-scrollgrid-liquid thead:first-child tr th .fc-scroller-harness .fc-scroller:after{
+    content: '';
+    position: absolute;
+    height: 25px;
+    width: 15px;
+    background: #000;
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+#eventCalendar table.fc-scrollgrid.fc-scrollgrid-liquid thead:first-child tr th .fc-scroller-harness .fc-scroller::before{
+    content: '';
+    position: absolute;
+    height: 25px;
+    width: 45px;
+    background: #000;
+    left: 0;
+    top: 0;
+    z-index: 1;
+}
+
+button.view_todo_btn {
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-right: .6rem;
+    color: #4c4b4b;
+}
+
+button.view_todo_btn:hover{
+    color: #000;
+    text-decoration: underline;
+}
+
+.no-data-box {
+    padding: 3rem;
+    border: 1px dashed #ced4da;
+    border-radius: .5rem;
+    background-color: #ffffff;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.no-data-box i.fa-folder-open {
+    color: #adb5bd;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.no-data-box h4 {
+    color: #222;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.no-data-box p{
+    font-size: 1rem;
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Expense Ledger CSS start from here  */
+
+.book-card {
+    border: none;
+    border-radius: 0.35rem; 
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.d-flex.justify-content-end.btn-action-group button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.d-flex.justify-content-end.btn-action-group button i{
+    margin-right: 3px;
+}
+.card-title-book {
+    color: #222;
+    font-weight: 700;
+}
+
+.card-text-description {
+    font-size: 0.9rem;
+    color: #6c757d;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.btn-action-group .btn {
+    border-radius: 0.5rem;
+    font-size: 0.7rem;
+    margin-left: 5px;
+}
+
+.expense-ledger-card, .categories-card {
+    border: 1px solid #ddd;
+    border-radius: .5rem;
+    box-shadow: none;
+    background: var(--card-bg);
+    margin-bottom: 1.5rem;
+    /* overflow: hidden; */
+    position: relative;
+}
+
+.categories-card nav{
+    position: absolute;
+    bottom: 0;
+    left: 1rem;
+}
+
+.categories-card .p-3{
+    background-color: #f7f7f7;
+}
+
+.expense-ledger-card.stat-card {
+    border-radius: .5rem;
+    padding: 1.5rem;
+    color: white;
+    cursor: default;
+    margin-bottom: 1.5rem;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: none;
+}
+
+.expense-ledger-card.stat-card .h5 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #222;
+    font-size: 1.5rem;
+}
+
+.text-xs {
+    font-size: .75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ddd;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.icon-bg {
+    opacity: 1;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    border-radius: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    line-height: 2;
+    width: 4rem;
+    text-align: center;
+}
+
+.icon-bg.income {
+    background: #38a64b1a;
+    color: #38a64b;
+}
+
+.icon-bg.expenses {
+    background: #d83b481a;
+    color: #d83946;
+}
+
+.icon-bg.total {
+    background: #007bff1a;
+    color: #007bff;
+}
+
+.form-control,
+.custom-select,
+.input-group {
+    border-radius: 0;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    color: #222;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    border-radius: .3rem;
+    overflow: hidden;
+}
+
+.custom-select {
+    padding: 0.1rem 1rem;
+}
+
+.form-control:focus,
+.custom-select:focus {
+    box-shadow: none;
+    border-color: #222;
+    background-color: #fff;
+}
+
+.input-group-text {
+    background-color: #f7f7f7;
+    border-right: none;
+    border-radius: 0;
+    color: #222;
+}
+
+.btn {
+    border-radius: .3rem;
+    font-weight: 500;
+    text-transform: capitalize;
+    font-size: 0.9rem;
+    padding: 0.5rem 1.2rem;
+}
+
+.btn:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.btn-primary-custom {
+    background-color: #222;
+    border: 1px solid #222;
+    color: #fff;
+}
+
+.btn-primary-custom:hover {
+    background-color: #000;
+    border-color: #000;
+    color: #fff;
+}
+
+.btn-danger-custom {
+    background-color: #fff;
+    color: #222;
+    border: 1px solid #ddd;
+}
+
+.btn-danger-custom:hover {
+    background-color: #f6f6f6;
+    color: #000;
+    border-color: #999;
+}
+
+.btn-outline-dark {
+    border-color: #ddd;
+    color: #222;
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark.active {
+    background-color: #222;
+    color: #fff;
+    border-color: #222;
+}
+
+.table thead th {
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #ddd;
+    color: #222;
+    font-weight: 600;
+    font-size: 1rem;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    border-top: none;
+}
+
+.table td {
+    font-size: 0.9rem;
+}
+
+.categories-card .table td{
+    white-space: nowrap;
+}
+
+.transactions-badge {
+    padding: 0.3em 0.6em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: .25rem;
+    border: 1px solid #ddd;
+    background-color: transparent;
+}
+
+span.transactions-badge.income {
+    color: #28a745;
+    border-color: #28a745;
+    background: #28a74524;
+}
+
+span.transactions-badge.expense {
+    color: #d83946;
+    border-color: #d83946;
+    background: #d839461c;
+}
+
+.category-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid #ddd;
+    background-color: #fff;
+}
+
+.category-item:last-child {
+    border-bottom: none;
+}
+
+.action-btn {
+    font-size: 20px;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    border: 1px solid transparent;
+    background: transparent;
+    color: #777;
+    border-radius: .16rem;
+}
+
+.categories-card .table td button{
+    font-size: 1rem;
+}
+
+.inline-summary-stat{
+    gap: 1rem;
+}
+
+.inline-summary-stat h6{
+    font-size: 1.1rem;
+}
+
+.inline-summary-stat span {
+    padding: 4px 9px;
+    font-size: 12px;
+    border-radius: 3px;
+    /* background: #f7f7f7; */
+}
+
+.inline-summary-stat .income span{
+    background: #28a7461a;
+}
+
+.inline-summary-stat .expense span{
+    background: #ff00001a;
+}
+
+.inline-summary-stat .balance span{
+    background: #5556fd1a;
+}
+
+/* RIGHT PANEL CSS  */
+
+aside.right-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    width: 520px;
+    max-width: 100%;
+    background: #fff;
+    z-index: 30;
+    box-shadow: -12px 0 30px rgba(18, 22, 30, 0.12);
+    transform: translateX(110%);
+    transition: transform .36s cubic-bezier(.2,.8,.2,1), box-shadow .36s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+aside.right-panel.show{
+    transform: translateX(0);
+}
+
+/* aside.right-panel.show .overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .28s ease;
+    z-index: 20;   top: 0;
+} */
+
+/* aside.right-panel.show .overlay {
+    position: fixed;
+    width: calc(100vw - 520px);
+    background: rgba(0 0 0 / 10%);
+    height: 100vh;
+    left: -196%;
+    display: block;
+    z-index: 20;
+    backdrop-filter: blur(1.5px);
+} */
+
+.right-panel-header {
+    padding: 28px 28px 12px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.right-panel-header h4 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.close-ico {
+    background: transparent;
+    border: 0;
+    font-size: 24px;
+}
+
+.right-panel-body {
+    padding: 22px 28px;
+    overflow-y: auto;
+    flex: 1 1 auto;
+}
+
+.right-panel-body #accordion .card{
+    border: 1px solid #ddd;
+    border-radius: .35rem;
+    margin-bottom: 1rem;
+    color: #222;
+    overflow: hidden;
+    background: #f7f7f7;
+}
+
+.right-panel-body #accordion .card .card-header{
+    background: #f7f7f7;
+    border-bottom: none;
+}
+
+.right-panel-body #accordion .card .card-body{
+    background: white;
+}
+
+.right-panel-body #accordion .card button{
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    text-align: left;
+    padding: 0;
+    width: 100%;
+}
+
+.right-panel-body #accordion .card button.btn:focus{
+    background: transparent;
+    border: none;
+}
+
+.checkbox-wrapper .custom-control{
+    margin-bottom: .4rem;
+}
+
+.right-panel-body #accordion .card .custom-control-input:checked~.custom-control-label::before,
+.dropdown-menu-box .custom-control-input:checked~.custom-control-label::before{
+    color: #fff;
+    border-color: #222;
+    background-color: #222;
+    border-radius: 3px;
+}
+
+.right-panel-body #accordion .card .custom-control-input:focus:not(:checked)~.custom-control-label::before,
+.dropdown-menu-box .custom-control-input:focus:not(:checked)~.custom-control-label::before{
+    border-color: #c4cdd6;
+    border-radius: 3px;
+}
+
+.right-panel-body #accordion .card .custom-control-input:focus~.custom-control-label::before,
+.dropdown-menu-box .custom-control-input:focus~.custom-control-label::before{
+    box-shadow: none;
+}
+
+.right-panel-body #accordion .card .custom-checkbox .custom-control-label::before,
+.dropdown-menu-box .custom-checkbox .custom-control-label::before{
+    border-radius: 3px;
+}
+
+.right-panel-footer {
+    padding: 18px 28px;
+    border-top: 1px solid #e9ecef;
+}
+
+.dropdown.no-arrow{
+    max-width: 250px;
+    width: 100%;
+    text-align: right;
+}
+
+.dropdown.no-arrow button{
+    padding: .42rem 1rem;
+}
+
+.dropdown.no-arrow button i{
+    margin-right: .3rem;
+}
+
+.dropdown-menu-box {
+    display: none;
+    position: absolute;
+    width: 100%;
+    border: 1px solid #ddd;
+    color: #222;
+    border-radius: .3rem;
+    padding: .8rem .8rem;
+    background: white;
+    top: 40px;
+    text-align: left;
+}
+
+.dropdown-menu-box.show{
+    display: block;
+}
+
+.dropdown-menu-box-footer {
+    padding-top: .8rem;
+    border-top: 1px solid #ddd;
+    margin-top: .8rem;
+}
+
+.dropdown-menu-box-footer button {
+    border: 1px solid #636161;
+    border-radius: .2rem;
+    font-size: .75rem;
+    font-weight: 500;
+    padding: .3rem .6rem !important;
+    color: #000000;
+    text-transform: uppercase;
+}
+
+.dropdown-menu-box-footer button:hover{
+    background: #ececec;
+}
+
+.dropdown-menu-box-footer button.cancel-filter {
+    border-color: #bdbdbd;
+    background: #e5e5e5;
+}
+
+/* POPUP MODAL CSS BLOCK  */
+
+.add-details-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: opacity 0.25s ease;
+}
+
+.add-details-modal-content {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 28rem;
+    margin: 1rem;
+}
+
+.add-details-modal-content h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1f2937;
+}
+
+.add-details-modal-content input{
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    margin-bottom: 0.75rem;
+    outline: none;
+}
+
+.add-details-modal-content .modal-actions button{
+    border-radius: .23rem;
+}
+
+.add-details-modal-content .modal-actions .btn-cancel {
+    color: #374151;
+    background-color: #e5e7eb;
+}
+
+.add-details-modal-content .modal-actions button {
+    padding: 0.5rem 1.25rem;
+    cursor: pointer;
+}
+
+.add-details-modal-content .modal-actions .btn-save-habit, .save-btn{
+    color: white;
+    background-color: #1c2022;
+}
+
+@media (max-width:500px) {
+    .fc .fc-button-group .fc-button {
+        font-size: .8em;
+        padding: 0.3em 0.4em;
+    }
+
+    .create_wrapper{
+        max-width: 360px;
+    }
+
+    button.create_event{
+        width: 100%;
+    }
+
+    #eventCalendar .fc-toolbar-title {
+        font-size: 1em;
+    }
+
+    #eventCalendar button.fc-today-button.fc-button.fc-button-primary{
+        font-size: .8em;
+    padding: 0.3em 0.4em;
+    }
+    .todo_body{
+        height: 450px;
+    }
+
+    .checkbox-wrapper-4 .cbx span:last-child{
+        padding-left: 3px;
+        font-size: 11px;
+    }
+
+    .dropdown.no-arrow {
+        max-width: 100px;
+    }
+}

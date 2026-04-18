@@ -1,0 +1,193 @@
+.popupOverlay{
+    background: rgba(0, 0, 0, 0.50);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9;
+}
+.popupContant{
+    max-width: 800px;
+    width: 90%;
+    height: 90dvh;
+    background-color: #fff;
+    position: relative;
+    
+}
+
+.popupOverlayUpdatePhoto .popupContant{
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+.popupHeader{
+    border-bottom: 2px solid var(--Base-Surface, #F7F7F7);
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+.popupHeader h3{
+    margin: unset;
+    color:  #06072D;
+    text-align: center;
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 500;
+}
+.clsePopupBtn{
+    all: unset;
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.contentSections{
+    padding: 40px;
+    height: calc(100% - 145px);
+    overflow-y: auto;
+}
+.instruc{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+}
+.instruc_img{
+    max-width: 175px;
+    width: 100%;
+}
+.instruc p{
+    color: #373857;
+    font-size: 16px;
+    font-weight: 400;
+}
+.guidelinesPara{
+    margin: 30px 0;
+}
+.guidelinesPara_h4{
+    color: #06072D;
+    font-size: 16px;
+    font-weight: 500;
+}
+.guidepointsec{
+    margin-top: 16px;
+}
+.guidePoints{
+    margin-bottom: 20px;
+}
+.guidePoints h3{
+    color: #373857;
+    font-size: 16px;
+    font-weight: 500;
+}
+.guidePoints h3 span{
+    padding-left: 6px;
+}
+.guidePoints p{
+    color: #6D6D6D;
+    font-size: 14px;
+    padding-left: 20px;
+}
+.sampleImages{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+.sampleImages img{
+    width: 100%;
+    height: 100%;
+}
+.uploadBtn{
+    position: absolute;
+    bottom: 0;
+    height: 100px;
+    width: 100%;
+    padding: 20px 40px 0;
+    background-color: #fff;
+}
+.uploadPic{
+    max-width: 215px;
+    width: 100%;
+    height: 54px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    background: #373857;
+    float: right;
+    color: #FFF;
+    font-size: 17px;
+    font-weight: 500;
+}
+.uploadPic:hover{
+    color: #fff !important;
+}
+@media(max-width: 767px){
+    .popupHeader{
+        height: 50px;
+    }
+    .popupHeader h3{
+        font-size: 20px;
+    }
+    .contentSections{
+        padding: 20px;
+        height: calc(100% - 120px);
+    }
+    .instruc{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .instruc p{
+        font-size: 13px;
+    }
+    .guidelinesPara_h4{
+        font-size: 14px;
+    }
+    .guidePoints h3{
+        font-size: 13px;
+    }
+    .guidePoints p{
+        font-size: 12px;
+    }
+    .uploadPic{
+        font-size: 13px;
+        max-width: 180px;
+        height: 44px;
+        float: unset;
+    }
+    .uploadBtn{
+        height: 80px;
+        display: flex;
+        justify-content: center;
+    }
+    .clsePopupBtn{
+        right: 10px;
+    }
+}
+@media(max-width: 400px){
+    .popupHeader h3{
+        font-size: 16px;
+    }
+    .clsePopupBtn svg{
+        width: 20px;
+    }
+    .uploadBtn{
+        padding: 10px;
+        height: 65px;
+    }
+}
+@media(max-width: 359px){
+    .guidePoints p{
+        font-size: 11px;
+    }
+    .contentSections{
+        padding: 10px;
+    }
+}

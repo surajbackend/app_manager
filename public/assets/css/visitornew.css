@@ -1,0 +1,591 @@
+.visitorGap{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.visitorTitl{
+    color: #06072D;
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: capitalize;
+    margin-top: 10px;
+}
+.visitorForm{
+    /* padding: 30px 20px;
+    border: 1px solid #EAEBF1; */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: unset ;
+    margin-top: 20px;
+}
+.visitorFormStep{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.visitorFormStep_span{
+    color: #06072D;
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    padding-bottom: 20px;
+    cursor: pointer;
+}
+.visitorFormStep_span strong{
+    color: #FF4142;
+    font-size: 18px;
+}
+.select2-container--default .select2-selection--multiple{
+    border: 1px solid #EAEBF1 !important;
+    background: #FFF !important;
+    height: 48px;
+    padding: 14px !important;
+    display: flex;
+    align-items: center;
+    border-radius: unset;
+}
+.select2-container .select2-search--inline .select2-search__field{
+    height: 22px;
+    color: #000000 !important;
+    font-family: Inter;
+    font-size: 14px !important;
+    font-weight: 400;
+}
+.listThings::placeholder, .select2-container .select2-search--inline .select2-search__field::placeholder, .reasonTextArea::placeholder {
+    color: #99A0B0;
+}
+.select2-container--default .select2-search--inline .select2-search__field{
+    line-height: unset !important;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__choice{
+    border-radius: 4px !important;
+    background: #F7F7F7 !important;
+    color: #373857 !important;
+    font-family: Inter;
+    font-size: 14px !important;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border: 0;
+}
+.select2-search--inline{
+    margin-left: 8px;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove{
+    top: unset !important;
+    border-right: 0;
+    left: 88%;
+    color: #000;
+}
+.select2-selection__choice__remove span{
+    font-size: 20px;
+    font-weight: 200;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__choice__display{
+    padding-right: 20px !important;
+}
+.select2-container .select2-selection--multiple .select2-selection__rendered, .select2-container--default .select2-selection--multiple .select2-selection__choice{
+    margin: 0 !important;
+    /* margin-right: 5px !important; */
+}
+.select2-container .select2-selection--multiple .select2-selection__rendered{
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    gap: 7px;
+}
+.select2-container--default .select2-selection--multiple.select2-selection--clearable{
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    height: auto;
+    min-height: 48px;
+}
+.select2-container .select2-search--inline .select2-search__field{
+    margin-top: 0 !important;
+    margin-left: 5px !important;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__clear{
+    top: 45%;
+    transform: translateY(-50%);
+    margin-top: unset !important;
+}
+.select2-selection__clear{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.select2-selection__clear span{
+    font-size: 25px;
+    font-weight: 200;
+}
+.select2-container{
+    width: 100% !important;
+}
+.visitDate{
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #EAEBF1;
+    background: #FFF;
+    cursor: pointer;
+}
+.subBtnVisit{
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    margin-top: 20px;
+}
+.userNameDsg .visitor_role{
+    margin: unset !important;
+}
+.createBtn{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+.visitSubmit{
+    max-width: 150px;
+    width: 100%;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #363D47;
+    font-size: 14px;
+    color: #fff;
+    font-weight: 500;
+    outline: 0;
+    border: 0;
+    text-transform: capitalize;
+}
+.visitSubmit:hover{
+    color: var(--white);
+}
+.visitDate {
+    color: #6f7175;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 400;
+}
+.emplName{
+    border: 1px solid #EAEBF1 !important;
+    height: 48px !important;
+    background: #FFF !important;
+    color: #99A0B0 !important;
+    font-family: Inter;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    padding: 0 14px !important;
+}
+.optionSec{
+    padding: 14px !important;
+}
+.select2-search__field{
+    color:  #99A0B0 !important;
+    font-family: Inter;
+    font-size: 14px !important;
+    font-weight: 400;
+}
+.dropdownAppendbox{
+    width: 100%;
+    border: 1px solid #EAEBF1;
+    background: #FFF;
+    height: 48px;
+    text-align: left;
+    padding: 0 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    outline: 0;
+}
+.empldropdowns li:hover {
+    background-color: #1967D2;
+    color: #fff;
+  }
+.empldropdowns{
+    background: #FFF;
+    box-shadow: 1px 3px 20px 0px rgba(0, 0, 0, 0.13);
+    max-height: 200px;
+    overflow-y: auto;
+    display: none;
+    
+}
+.empldropdowns > li{
+    padding: 14px;
+}
+.timerSec{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.reasonTextArea{
+    height: 112px;
+    padding: 14px;
+    border: 1px solid #EAEBF1;
+    max-height: 120px;
+    min-height: 100px;
+}
+
+.visitorOption_tab{
+    max-width: 340px;
+    width: 100%;
+    margin-top: 20px;
+    border: 1px solid #EBEFF0;
+    background-color: #f7f7f7;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+.visitorOption_tab button, .visitorOption_tab a{
+    all: unset;
+    width: 100%;
+    color: #373857;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 5px;
+    text-align: center;
+    cursor: pointer;
+}
+.visitor_active{
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+}
+.individualPass, .groupPass{
+    display: none;
+}
+.passIssueName{
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+}
+.visitor_role{
+    margin-top: -5px;
+    color: #99A0B0;
+    font-size: 12px;
+    width: 150px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.userImagePic{
+    width: 36px;
+    height: 36px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1.5px solid #FFFFFF;
+    overflow: hidden;
+}
+.userImagePic img{
+    width: 100%;
+}
+.moreUserCircle{
+    background: #FFEAEA;
+    color: #373857;
+    font-size: 12px;
+    cursor: pointer;
+}
+.actionBtnSec{
+    position: relative;
+}
+.actionIcon{
+    all: unset;
+}
+.passMoreAction{
+    box-shadow: 3px 2px 10px 0px #BEBEBE40;
+    background: #FFFFFF;
+    width: 120px;
+    border-radius: 1px;
+    padding: 8px;
+    margin: unset;
+    position: absolute;
+    top: 70%;
+    right: 53%;
+    display: none;
+    z-index: 1;
+}
+.table-primary tbody tr:nth-last-child(1) .passMoreAction, .table-primary tbody tr:nth-last-child(2) .passMoreAction, .table-primary tbody tr:nth-last-child(3) .passMoreAction{
+    top: unset;
+    bottom: 0%;
+    right: 60%;
+}
+.table-primary tbody tr:nth-last-child(1) .moreUserList, .table-primary tbody tr:nth-last-child(2) .moreUserList{
+    max-height: 80px;
+    top: unset;
+    bottom: 70%;
+}
+.passMoreAction li{
+    all: unset;
+    border-bottom: 1px solid  #EBEFF0;
+    padding: 6px 10px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    align-items: center;
+}
+[data-type="edit"]>img{
+    padding-left: 5px;
+}
+.passMoreAction li a{
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    align-items: center;
+    color: inherit;
+}
+.passMoreAction li:hover, .menuItem:hover i,
+.menuItem:hover span{
+    cursor: pointer;
+    transform: scale(1.05 );
+    transition: 0.2s transform;
+    background-color: #f1f1f1;
+}
+.passMoreAction li:last-of-type{
+    border-bottom: unset;
+}
+.gropEmp{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.gropEmp .userImagePic{
+    margin-right: -15px;
+}
+.gropEmp .userImagePic img:hover {
+    transform: scale(1.2);
+    transition: all 0.2s linear;
+}
+.moreUserList{
+    box-shadow: 0px 4px 12px 0px #0000000F;
+    background-color: #ffffff;
+    max-width: 140px;
+    min-width: 100px;
+    padding: 4px 6px;
+    width: 100%;
+    max-height: 180px;
+    overflow-y: auto;
+    margin: unset;
+    position: absolute;
+    top: 70%;
+    left: 30%;
+    z-index: 1;
+    display: none;
+
+}
+.moreUserList li{
+    display: flex;
+    gap: 25px;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    text-transform: capitalize;
+}
+/* .moreUserCircle:hover + .moreUserList{
+    display: block;
+} */
+
+.visiterViewPopup{
+    background: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height:100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    backdrop-filter: blur(2px);
+}
+.passForIndividual, .passDelePopup, .passForGroup{
+    display: none;
+}
+.viewPass{
+    max-width: 875px;
+    width: 95%;
+    background-color: #ffffff;
+    max-height: 80dvh;
+    overflow-y: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.passDelePopup .delpopUp_main{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.viewPass_header{
+    border-bottom: 2px solid #EBEFF0;
+    padding: 24px 24px 16px;
+    display: flex;
+    justify-content: space-between;
+}
+.viewPass_header h5{
+    font-size: 20px;
+    color: #373857;
+    margin-bottom: unset;
+}
+.popupClsBtn{
+    all: unset;
+}
+.detailsOfPass{
+    padding: 24px;
+}
+.detailsSec{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 12px;
+}
+.detailsSec_div{
+    padding: 6px 12px;
+}
+.detailsSec_span{
+    color: #99A0B0;
+    font-size: 14px;
+    line-height: 18px;
+}
+.detailsSec_div p{
+    font-size: 14px;
+    font-weight: 500;
+    color: #373857;
+    margin-top: 8px;
+}
+.mt-8px{
+    margin-top: 8px;
+}
+.table thead th{
+    background-color: #1c2224;
+}
+.passTabele{
+    margin-top: 16px;
+}
+
+.noDatamsgSec{
+    margin-top: 15px;
+    height: 580px;
+    max-height: 90vh;
+    border: 1px solid#EBEFF0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.noDataClmn{
+    width: 100px;
+    height: 100px;
+    background-color: #373857;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.table-primary thead{
+    height: 62px;
+}
+.table thead th{
+    vertical-align: middle;
+}
+.noDataClmn img{
+    width: auto;
+    height: auto;
+}
+#group_cancel{
+    max-width: 140px;
+    width: 100%;
+}
+.noDatamsgSec h4{
+    margin-top: 24px;
+    font-size: 24px;
+    color: #373857;
+}
+.noDatamsgSec span{
+    text-align: center;
+    font-size: 16px;
+    color: #99A0B0;
+}
+.addVisiBtn{
+    margin-top: 15px;
+    max-width: 140px;
+    width: 100%;
+    height: 48px;
+    background-color: #363D47;
+    font-size: 14px;
+    color: #ffffff;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.addVisiBtn:hover{
+    color: #ffffff;
+}
+.content-header{
+    padding: unset
+  }
+  .content-header nav{
+    margin:unset
+  }
+  .content-header h4.content-title{
+    margin:16px 0;
+    font-size:20px;
+  }
+  .content-header >div{
+    width: 100%;
+  }
+  .sts_tooltiptext{
+    left: 10% !important;
+  }
+  .passTable{
+    border: 1px solid #EBEFF0;
+    padding:20px
+  }
+  .noPassSec{
+    border: 0;
+  }
+  /* .createGrp, .exisitingGroup{
+    display: none;
+  }
+  .frmAct{
+    display: block;
+  } */
+
+@media(max-width:600px){
+    .visitorOption_tab{
+        max-width: 100%;
+        padding: 4px;
+    }
+    .visitorOption_tab button, .visitorOption_tab a{
+        padding: 10px;
+    }
+    .noDatamsgSec h4{
+        font-size: 20px;
+    }
+    .noDatamsgSec span{
+        font-size: 12px;
+    }
+    .addVisiBtn{
+        max-width: 120px;
+        height: 40px;
+        font-size: 12px;
+    }
+    .timerSec{
+        grid-template-columns: 1fr;
+        gap: unset;
+    }
+    .noDataClmn{
+        width: 80px;
+        height: 80px
+    }
+}

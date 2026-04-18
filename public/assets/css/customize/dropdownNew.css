@@ -1,0 +1,66 @@
+.swc-select .s-hidden {
+    visibility: hidden;
+    padding-right: 10px;
+}
+
+.swc-select {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    color: black;
+    border: 1px solid var(--border);
+    height: 48px;
+    width: 100%;
+}
+
+.swc-select .styledSelect {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: white;
+    padding: 12px 40px 12px 10px;
+    cursor: pointer;
+    width: 100%;
+    height: auto;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.swc-select .styledSelect:after {
+    content: url(/images/dashboard/arrowIcon.svg);
+    position: absolute;
+    top: 13px;
+    right: 6px;
+}
+
+.swc-select .options {
+    display: none;
+    position: absolute;
+    top: 108%;
+    right: 0;
+    left: 0;
+    z-index: 999;
+    margin: 0 0;
+    padding: 0 0;
+    list-style: none;
+    box-shadow: 1px 3px 20px 0px #00000021;
+    background-color: var(--white);
+    min-height: auto;
+    max-height: 180px;
+    overflow-y: auto;
+    width: 100%;
+}
+
+.swc-select .options li {
+    padding: 12px 12px 12px 14px;
+    border-color: transparent transparent rgba(0, 0, 0, 0.1) transparent;
+    cursor: pointer;
+}
+
+.swc-select .options li:hover {
+    background-color: var(--black);
+    color: var(--white);
+}

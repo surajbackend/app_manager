@@ -1,0 +1,141 @@
+.mt-12 {
+    margin-top: 12px;
+}
+
+.input {
+    height: 48px;
+}
+
+.dropdown-csc .dropdown-cs {
+    padding: 0;
+    height: auto;
+    border: 1px solid var(--border);
+}
+
+/*the container must be positioned relative:*/
+.dropdown-csc .dropdown-cs {
+    position: relative;
+    font-family: Arial;
+}
+
+.dropdown-csc .dropdown-cs select {
+    display: none;
+    /*hide original SELECT element:*/
+}
+
+.dropdown-csc .dropdown-select-selected {
+    background-color: var(--white);
+    /* text-transform: uppercase; */
+    color: var(--placeholder);
+    width: 100%;
+    height: auto;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.dropdown-cs .dropdown-select-selected{
+    color: #909090 !important;
+}
+
+.dropdown-cs .dropdown-select-selected.selectedText{
+    color: #373857 !important;
+}
+
+.dropdown-cs .dropdown-select-selected.selectedText::first-letter{
+   text-transform: capitalize;
+}
+
+/*style the arrow inside the select element:*/
+.dropdown-csc .dropdown-select-selected:after {
+    content: url(/images/dashboard/arrowIcon2.svg);
+    /* border-color: var(--black) transparent transparent transparent;
+    border-top: 2px solid var(--black);
+    border-left: 2px solid var(--black); */
+    /* width: 9px;
+    height: 9px; */
+    position: absolute;
+    right: 10px;
+    top: 30%;
+    transition: 0.2s linear;
+    filter: brightness(30%);
+}
+
+/*point the arrow upwards when the select box is open (active):*/
+.dropdown-csc .dropdown-select-selected.select-arrow-active:after {
+    transform: rotate(180deg);
+    top: 20%;
+}
+
+/*style the items (options), including the selected item:*/
+.dropdown-csc .select-items li,
+.dropdown-csc .dropdown-select-selected {
+    padding: 12px 50px 12px 14px;
+    border-color: transparent transparent rgba(0, 0, 0, 0.1) transparent;
+    cursor: pointer;
+    user-select: none;
+    background-color: #fff;
+    color: #141414;
+}
+.dropdown-csc .select-items li{
+    padding: 12px;
+}
+
+/* .select-items li:nth-of-type(1) {
+    color: #99A0B0;
+    pointer-events: none;
+} */
+
+/*style items (options):*/
+.dropdown-csc .select-items {
+    position: absolute;
+    box-shadow: 1px 3px 20px 0px #00000021;
+    background-color: var(--white);
+    min-height: auto;
+    max-height: 180px;
+    overflow-y: auto;
+    width: 100%;
+    top: 105%;
+    left: 0;
+    right: 0;
+    z-index: 99;
+}
+
+/*hide the items when the select box is closed:*/
+.dropdown-csc .select-hide {
+    display: none;
+}
+
+.dropdown-csc .select-items li:hover {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+/* 
+.dropdown-csc .same-as-selected {
+    background-color: var(--black);
+    color: var(--white);
+} */
+.selectedText {
+    color: var(--fontClr) !important;
+}
+
+#quantity {
+    cursor: default;
+    pointer-events: none;
+}
+
+.select-items .selected_li{
+    background-color: #f4f4f4;
+    border: 0;
+}
+
+.select-items .focus_li{
+    background-color: #f4f4f4;
+    border: 0;
+}
+
+.custom-disabled-option {
+    color: rgb(153, 160, 176);
+    pointer-events: none;
+}

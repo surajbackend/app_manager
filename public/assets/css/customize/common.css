@@ -1,0 +1,127 @@
+:root {
+    --black: #131313;
+    --white: #ffffff;
+    --lightGray: #ccc;
+    --border: #EAEBF1;
+    --placeholder: #99A0B0;
+    --fontClr: #000;
+    --errorBorder: red;
+    --tabText: #1A1A1A;
+}
+
+.mb-12 {
+    margin-bottom: 12px;
+}
+.mb-20 {
+    margin-bottom: 20px;
+}
+.gap-5 {
+    gap: 5px
+}
+
+.inputStyle {
+    border: 1px solid var(--border);
+    padding: 12px;
+    height: 48px;
+    width: 100%;
+}
+
+.inputHeight {
+    height: 48px;
+}
+
+.tabStyle {
+    border: 1px solid var(--border);
+    padding: 15px;
+    font-size: 12px;
+    color: var(--tabText);
+    font-weight: 500;
+}
+
+.error-border {
+    border: 1px solid var(--errorBorder) !important;
+}
+
+.text-danger{
+    text-transform: math-auto !important;
+    font-weight: 500;
+}
+
+.filterDatePosition::after{
+    right: 25px !important;
+    top: 73% !important;
+}
+
+.formLabel{
+    color: #373857;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.mandatorySimple{
+    color: #DC3545;
+    font-size: 14px;
+    padding-left: 2px;
+}
+
+.blckBtn {
+    background-color: #363D47;
+    color: #fff;
+    float: right;
+    margin-top: 30px;
+    height: 50px;
+    font-weight: 500;
+    text-transform: capitalize;
+    max-width: 140px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 0 16px;
+    outline: unset !important;
+}
+
+.blckBtn:hover{
+    color: #fff;
+    background-color: #4e5259;
+}
+
+
+/* File upload */
+.uploadFile {
+    width: 100%;
+    background-color: white;
+    border: 1px solid var(--border);
+    color: grey;
+    font-size: 16px;
+    line-height: 23px;
+    overflow: hidden;
+    padding: 11px;
+    position: relative;
+    resize: none;
+    cursor: pointer;
+    margin: 0;
+}
+
+.uploadFile i {
+    margin-right: 10px;
+}
+
+.uploadFile .filename {
+    display: inline-block;
+    color: var(--placeholder);
+}
+
+.uploadFile input[type="file"] {
+    cursor: pointer !important;
+    display: block;
+    font-size: 999px;
+    filter: alpha(opacity=0);
+    min-height: 100%;
+    min-width: 100%;
+    opacity: 0;
+    position: absolute;
+    right: 0px;
+    text-align: right;
+    top: 0px;
+    z-index: 1;
+}

@@ -1,0 +1,304 @@
+.rightSide_commonContainer{
+    max-width: 685px;
+    width: 100%;
+    text-transform: capitalize;
+}
+.newcontent-header{
+    padding-left: 15px;
+    padding-bottom: 16px;
+}
+ol, ul{
+    list-style: none;
+}
+button{
+    border: unset;
+    background-color: unset;
+    outline: unset !important;
+}
+.commonBtn{
+    text-transform: capitalize;
+    max-width: 140px;
+    width: 100%;
+    height: 44px;
+    justify-content: center;
+    align-items: center;
+    padding: 0 16px;
+    outline: unset !important;
+}
+.dFlex{
+    display: flex;
+}
+.dGrid{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.detailDropDown{
+    position: relative;
+}
+.listDropDown{
+    text-transform: capitalize;
+    text-align: left;
+    color: #99A0B0;
+}
+.empInputDeatils_h3{
+    color: #06072D;
+    font-size: 20px;
+}
+.empInputDeatilsBody{
+    margin-top: 16px;
+    padding-top: 20px;
+}
+.detailsInput{
+    /* margin-bottom: 20px; */
+    position: relative;
+}
+.detailsInput input{
+    color: #000;
+    cursor: pointer;
+}
+.detailsInput input::placeholder{
+    color: #99A0B0;
+}
+.detailsInput input::selection{
+    color: #000;
+}
+.detailDropDown_ul{
+    box-shadow: 1px 3px 20px 0px #00000021;
+    background-color: #fff;
+    position: absolute;
+    min-height: 90px;
+    max-height: 180px;
+    /* height: 100%; */
+    overflow-y: auto;
+    width: 100%;
+    display: none;
+    z-index: 1;
+}
+.detailDropDown_ul li{
+    padding: 12px 14px;
+    cursor: pointer;
+}
+.detailDropDown_ul li:hover{
+    background-color: #131313;
+    color: #fff;
+}
+.detailsInput span{
+    color: #373857;
+    font-size: 14px;
+    font-weight: 500;
+}
+.detailsInput strong{
+    color: #DC3545;
+    font-size: 14px;
+    padding-left: 2px;
+}
+.listThings{
+    margin: 0;
+    align-items: center;
+    width: 100%;
+    height: 48px;
+    padding: 10px 14px;
+    border: 1px solid #EAEBF1;
+    margin-top: 12px;
+    overflow-y: auto;
+    cursor: pointer;
+}
+
+.detailsInputboth {
+    position: relative;
+    display: inline-block;
+}
+
+.detailsInputboth .timeSetBox {
+    padding-right: 30px;
+}
+
+.detailsInputboth::after {
+    content: url('/images/dashboard/time_picker.svg');
+    position: absolute;
+    right: 10px; 
+    top: 73%;
+    transform: translateY(-50%);
+    pointer-events: none; 
+}
+
+.detailsInput_textbox{
+    width: 100%;
+    max-height: 130px;
+    border: 1px solid #EAEBF1;
+    padding: 14px;
+    margin-top: 12px;
+    resize: none;
+    cursor: auto;
+}
+.calendarIcon{
+    cursor: pointer;
+}
+.addBreakBtn{
+    border: 1px solid #28A745;
+    color: #28A745 !important;
+    cursor: pointer;
+    font-weight: 500;
+}
+.delBtn{
+    max-width: 76px;
+    height: 48px;
+    width: 100%;
+    background-color: #FFDBDD;
+    color: #CB444A;
+    font-size: 14px;
+    font-weight: 500;
+}
+.addBreakDeta{
+    display: flex;
+    align-items: end;
+    gap: 30px;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+.addBreakDeta .detailsInputboth{
+    width: 100%;
+    position: relative;
+}
+.detailsInputboth{
+    display: flex;
+    flex-direction: column;
+}
+.clockIcon{
+    z-index: 1 !important;
+}
+.subMitBtn{
+    background-color: #363D47;
+    max-width: 140px;
+    width: 100%;
+    color: #fff;
+    float: right;
+    margin-top: 30px;
+    height: 50px;
+    font-weight: 500;
+}
+
+button.commonBtn.subMitBtn.btn.btn-dark.submit,
+button.btn.commonBtn.btn.btn-dark.subMitBtn,
+button.btn.btn-secondary.salaryPopupClsBtn.subMitBtn{
+    /* background-color: #363D47; */
+    background-color: #000;
+    max-width: 140px;
+    width: 100%;
+    color: #fff;
+    margin-top: 30px;
+    height: 50px;
+    font-weight: 500;
+    border-radius: 0;
+    font-size: 14px;
+}
+button.commonBtn.subMitBtn.btn.btn-dark.submit:hover, button.btn.commonBtn.btn.btn-dark.subMitBtn:hover, button.btn.btn-secondary.salaryPopupClsBtn.subMitBtn:hover{opacity: 1;}
+button.commonBtn.subMitBtn.btn.btn-dark.submit:focus, button.btn.commonBtn.btn.btn-dark.subMitBtn:focus, button.btn.btn-secondary.salaryPopupClsBtn.subMitBtn:focus{box-shadow: 0 0 0 0.2rem rgba(84, 90, 99, 0.5);}
+.salary_bu_cen{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@media(max-width: 1023px){
+ .rightSide_commonContainer, .noDatamsgSec{
+    margin: auto;
+    max-width: 600px;
+ }   
+}
+@media(max-width: 600px){
+    .listThings{
+        height: 44px;
+        font-size: 13px;
+        padding: 8px 10px;
+    } 
+    .delBtn{
+        height: 44px;
+    }
+    .addBreakBtn{
+        height: 36px;
+    }  
+    .addBreakDeta{
+        gap: 16px;
+    }
+    .detailsInput{
+        margin-bottom: 16px;
+    }
+    .detailsInput.dGrid.mb-20{
+        gap: 16px;
+    }
+    .dGrid{
+        grid-template-columns: 1fr;
+        gap: unset;
+    }
+    .empInputDeatilsBody{
+        padding-top: unset;
+    }
+    .timerSec>div{
+        margin-bottom: 16px;
+    }
+    .addBreakDeta >.detailsInputboth:nth-of-type(1), .timerSec{
+        margin-bottom: unset;
+    }
+    .subMitBtn{
+        height: 40px;
+    }
+}
+
+.borderArrow{
+    border-top: 2px solid #000;
+    border-left: 2px solid #000;
+    width: 9px;
+    height: 9px;
+    position: absolute;
+    right: 22px;
+    top: 58%;
+    transform: rotate(225deg) translateY(50%);
+    transition: 0.1s linear;
+}
+.borderArrow_act{
+    transform: rotate(405deg) translateY(50%);
+    right: 13px;
+    top: 55%;
+    
+}
+/* salay css */
+.popups_Overley{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.40);
+}
+.detailsInputsala, .salary_popups h3{
+    width: 100%;
+}
+.salary_popups{
+    text-transform: capitalize;
+    max-width: 560px;
+    width: 90%;
+    padding: 20px;
+    min-height: 250px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.popClseBtn{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.salary_popups h3{
+    color: #06072D;
+    font-size: 20px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #F7F7F7
+}
+.salary_popups .subMitBtn{
+    margin-top: 15px;
+}

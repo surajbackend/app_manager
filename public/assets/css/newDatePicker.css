@@ -1,0 +1,90 @@
+.date_picker {
+    position: relative;
+    display: inline-block;
+}
+
+.date_picker.datePickerForm {
+    padding-right: 30px;
+}
+
+.date_picker::after {
+    content: url('/images/dashboard/date_picker.svg');
+    position: absolute;
+    right: 14px; 
+    top: 74%;
+    transform: translateY(-50%);
+    pointer-events: none; 
+}
+
+@media (max-width: 350px) {
+    .air-datepicker {
+        width: 80vw !important;
+    }
+
+    .air-datepicker-cell {
+        height: 34px;
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 350px) {
+    .air-datepicker {
+        width: 330px;
+    }
+
+    .air-datepicker-cell {
+        height: 45px;
+    }
+}
+
+.air-datepicker-nav {
+    padding: 12px 5px !important;
+}
+
+.air-datepicker-nav--title {
+    width: 100%;
+}
+
+.air-datepicker-cell {
+    font-weight: 500;
+    color: #000000;
+}
+
+.air-datepicker--content {
+    padding: 15px 4px !important;
+}
+
+.air-datepicker-body--cells {
+    margin-top: 15px;
+}
+
+.air-datepicker-cell.-selected- {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+.air-datepicker-cell.-selected-.-current- {
+    color: #fff !important;
+    background: #000 !important;
+}
+
+/* .air-datepicker-cell.-selected- {
+    border-radius: 50%;
+}
+
+.air-datepicker-cell:hover {
+    border-radius: 50% !important;
+} */
+
+.air-datepicker-body--day-name {
+    color: #000 !important;
+}
+
+.air-datepicker-cell.-current- {
+    color: #DC3545 !important;
+}
+
+.air-datepicker-body--cells.-days- {
+    grid-auto-rows: 45px !important;
+    cursor: pointer !important;
+}

@@ -1,0 +1,152 @@
+/* *********date picker and time picker css start************ */
+.inpParPikr {
+    width: 100%;
+    height: 48px;
+    border: 1px solid #ebeff0;
+    position: relative !important;
+    display: flex !important;
+    background: #FFF;
+    margin-top: 12px;
+}
+.inpParPikr input{
+    border: 0 !important;
+    outline: 0 !important;
+    height: 100%;
+    cursor: pointer;
+}
+.inpParPikr label{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 14px;
+    z-index: 3;
+    cursor: pointer;
+}
+.wrkshpEvntDv.tmr_picker {
+    flex-direction: row;
+}
+.form-group.tmrWhlPar {
+    width: 100%;
+}
+.form-group.tmrWhlPar .evntHdng{
+    margin-bottom: unset ;
+}
+.form-control.tmrInp {
+    border: none;
+    outline: none;
+    box-shadow: none;
+    -webkit-box-shadow: none;
+}
+.form-control.tmrInp:focus{
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    border: none !important;
+}
+li.picker-switch.accordion-toggle {
+    display: none;
+}
+.bootstrap-datetimepicker-widget a[data-action] {
+    color:  #373857;
+}
+.glyphicon-chevron-up::before, .glyphicon-chevron-down:before{
+    display: none;
+}
+
+.glyphicon-chevron-up::after{
+    content: "";
+    border: solid  #373857;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 4px;
+    transform: translateY(0px) rotate(-135deg) ;
+    -webkit-transform:translateY(0px) rotate(-135deg);
+}
+.glyphicon-chevron-down::after{
+    content: "";
+    border: solid  #373857;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 4px;
+    transform:translateY(0px) rotate(45deg);
+    -webkit-transform:translateY(0px) rotate(45deg);
+}
+
+.bootstrap-datetimepicker-widget table td span:hover{
+    background: none !important; 
+}
+.bootstrap-datetimepicker-widget table thead tr:first-child th:hover{
+    background: none !important; 
+}
+.btn-primary{
+    background:  #5556FD !important ;
+    border-color:  #5556FD !important;
+}
+.bootstrap-datetimepicker-widget button[data-action]{
+    padding: 10px !important;
+}
+.bootstrap-datetimepicker-widget .timepicker-hour, .bootstrap-datetimepicker-widget .timepicker-minute, .bootstrap-datetimepicker-widget .timepicker-second {
+    color: #363D47 !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    font-family: 'inter' !important;
+}
+.bootstrap-datetimepicker-widget table th.disabled, .bootstrap-datetimepicker-widget table th.disabled:hover {
+   opacity: 0.7;
+}
+.bootstrap-datetimepicker-widget table td.day:hover{
+    color: #000;
+}
+.fa .fa-chevron-left::after{
+    content: "";
+    border: solid #373857;
+    border-width: 0 2px 2px 0;
+    display: inline-block;
+    padding: 4px;
+    transform: translateY(10px) rotate(-135deg) ;
+    -webkit-transform:translateY(30px) rotate(-135deg);
+}
+
+.bootstrap-datetimepicker-widget table td.today{
+    background:#373857;
+    color: #fff;
+}
+
+.bootstrap-datetimepicker-widget table td.today:before{
+    all: unset !important;
+}
+.bootstrap-datetimepicker-widget.dropdown-menu{
+    width: 22em !important;
+}
+.bootstrap-datetimepicker-widget table th {
+    font-size: 14px;
+    font-weight: 400;
+}
+.evntHdng{
+    font-size: 14px;
+    font-weight: 500;
+    color: #373857;
+    margin-bottom: 12px;
+    font-family: 'Inter';
+}
+.to_date_pkr_Icon{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 14px;
+}
+.form_Control{
+    position: relative;
+    z-index: 1;
+    background: transparent;
+    cursor: pointer;
+}
+.form_Control::placeholder{
+    color: #909090;
+    font-size: 14px;
+}
+@media(max-width: 359px){
+    .bootstrap-datetimepicker-widget.dropdown-menu{
+        width: 20em !important;
+        transform: translateX(-5px)
+    }
+}

@@ -1,0 +1,98 @@
+.sts_time_picker_main::-webkit-scrollbar {
+    display: none;
+}
+
+.sts_time_picker_main {
+    display: flex;
+    gap: 10px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    position: absolute;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    width: max-content;
+    display: none;
+    /* Hide by default */
+    max-height: 200px;
+}
+
+.hours_clock {
+    position: relative;
+}
+
+#hours {
+    cursor: pointer;
+}
+
+.hours_clock::after {
+    content: url(/images/dashboard/time_picker.svg);
+    position: absolute;
+    right: 10px;
+    top: 73%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.sts_time_picker_main .hours,
+.sts_time_picker_main .minutes,
+.sts_time_picker_main .ampm {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 200px;
+    overflow: scroll;
+}
+
+.sts_time_picker_main .hours li,
+.sts_time_picker_main .minutes li,
+.sts_time_picker_main .ampm li {
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    margin: 2px;
+    text-align: center;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-container {
+    display: none;
+}
+
+.sts_time_picker_main .hours li:hover,
+.sts_time_picker_main .minutes li:hover,
+.sts_time_picker_main .ampm li:hover {
+    background-color: #EAEBF1;
+}
+
+.sts_time_picker_main .selected,
+.sts_time_picker_main .selected:hover {
+    background-color: #5556FD !important;
+    color: white;
+}
+
+.sts_time_picker_main .ampm {
+    display: flex;
+    flex-direction: column;
+}
+
+.sts_time_picker_main .button-container {
+    margin-top: 10px;
+    text-align: right;
+}
+
+.sts_time_picker_main .apply-btn {
+    background-color: #5556FD;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.sts_time_picker_main .apply-btn:hover {
+    background-color: #0056b3;
+}

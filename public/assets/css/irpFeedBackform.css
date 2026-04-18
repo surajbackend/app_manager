@@ -1,0 +1,528 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&family=Mulish:ital,wght@1,400;1,700&family=Nunito+Sans:ital,opsz,wght@1,6..12,700;1,6..12,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#irpfeedBackForm, #irpfeedBackpopup{
+    width: 100%;
+    height: 100dvh;
+    position: fixed;
+    z-index: 4;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.60);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+    /* display: none; */
+}
+.opinionMattersPopup{
+    max-width: 800px;
+    width: 90%;
+    height: auto;
+    background-color: #fff;
+    border-radius: 10px;
+}
+.opinionHeaderText{
+    width: 100%;
+    height: 64px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #F7F7F7;
+}
+.opinionHeaderText span{
+    color: #06072D;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+}
+.opinionMattersPopupClse{
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.irpfeedBackContent{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0 40px;
+}
+.irpfeedBackContent img{
+    max-width: 190px;
+    width: 100%;
+}
+.irpfeedBackContent p{
+    color: #373857;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 30px;
+}
+.irpfeedBackSubmit{
+    border-radius: 10px;
+    background: #373857;
+    max-width: 260px;
+    width: 90%;
+    height: 54px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+    border: 0;
+    outline: 0;
+}
+
+.irpfeedBackForm{
+    width: 100vw;
+    height: 100dvh;
+    overflow-y: auto;
+    padding: 40px;
+    border: 1px solid #EAEBF1;
+    font-family: 'Inter', sans-serif;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    background-color: #fff;
+    z-index: 4;
+    /* display: none; */
+    margin: auto;
+    transform: translate(-50%, -50%);
+}
+.irpfeedFormCls,.officeSurveyFormCls{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+}
+.irpfeedBackForm_title{
+    color:  #06072D;
+    font-size: 24px;
+    font-weight: 500;
+}
+.irpDropdown{
+    margin-top: 50px;
+}
+.irpDropdown_p{
+    color: #06072D;
+    font-size: 18px;
+    font-weight: 500;
+}
+.irpKnownMonths{
+    margin-top: 16px;
+    height: 48px;
+    border: 1px solid #EAEBF1;
+    background: #FFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 551px;
+    width: 100%;
+    position: relative;
+    cursor: pointer;
+    padding: 0 10px;
+}
+.irpKnowndropdown{
+    position: absolute;
+    bottom: -227px;
+    left: 0;
+    max-height: 230px;
+    min-height: 194px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-width: 551px;
+    width: 100%;
+    background: #FFF;
+    box-shadow: 1px 3px 20px 0px rgba(0, 0, 0, 0.13);
+    cursor: pointer;
+    display: none;
+}
+.irpKnowndropdown::-webkit-scrollbar{
+    width: 3px;
+}
+::-webkit-scrollbar-thumb {
+    background: #888; 
+  }
+.irpKnowndropdown li{
+    background: #FFF;
+    padding: 14px;
+    list-style: none;
+    color: #373857;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+.fa-less-than:before{
+    content: "\3c";
+    font-size: 12px;
+    padding-right: 4px;
+    vertical-align: middle;
+}
+.irpKnowndropdown li:hover{
+    background: #1967D2;
+    color: #fff;
+}
+.irpKnownMonths span{
+    color: #373857;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+.irpfeedBack_form{
+    width: 100%;
+}
+.irpfeedBack_form_head{
+    display: flex;
+    padding: 16px 30px 16px 16px;
+    justify-content: flex-end;
+    background: #F7F7F7;
+    margin-top: 30px;
+    width: 100%;
+}
+.irpfeedBack_form_head_span{
+    display: flex;
+    justify-content: flex-end;
+    gap: 145px;
+}
+.irpfeedBack_form_head_span span{
+    text-transform: capitalize;
+    color: #373857;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+}
+.irpfeedBackbdy,.office_survey_bdy{
+    border: 1px solid #EAEBF1;
+    /* padding: 20px; */
+    margin-top: 30px;
+    cursor: pointer;
+}
+.queryDetail{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 20px 15px 13px;
+}
+.queryDetail span{
+    color: #06072D;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    z-index: -1;
+}
+.queryDetailsvg_active{
+    transform: rotate(180deg);
+    transition: 0.2s linear;
+}
+.queryAccordi{
+    display: flex;
+    width: 100%;
+    padding: 20px 20px 20px 30px;
+    justify-content: space-between;
+    align-items: center;
+}
+.queryAccordi span{
+    width: 60%;
+    color: #373857;
+    font-size: 16px;
+    font-weight: 400;
+}
+.queryCheckbox{
+    display: flex;
+    justify-content: flex-end;
+    gap: 170px;
+    width: 42%;
+}
+.queryCheckbox_size{
+    cursor: pointer;
+}
+.irpfeedBackError{
+    border: 1px solid #F60B0B;
+}
+.queryCheckbox .queryCheckbox_size{
+    width: 18.75px !important;
+    height: 18.75px !important;
+}
+.queryDropgrey{
+    background: #F7F7F7;
+}
+.queryDroplite{
+    border: 1px solid #F7F7F7;
+    background: #FFF;
+}
+.satisfaction_textbox{
+    padding: 20px 30px;
+}
+.satisfaction_textbox p{
+    color: #373857;
+    font-size: 16px;
+    font-weight: 500;
+    padding-bottom: 20px;
+}
+.textBoxsec{
+    width: 100%;
+    border: 1px solid #EAEBF1;
+    max-height: 120px;
+    max-width: 100%;
+    min-height: 90%;
+    height: 112px;
+    padding: 10px;
+}
+.ratingStar{
+    display: flex;
+    padding: 10px 0px;
+    align-items: center;
+    gap: 16px;
+}
+.ratingStar_span{
+    color: #373857 !important;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+.ratingStar_span svg{
+    fill: red !important;
+}
+.ratingStar_text{
+    color: #373857;
+    font-size: 16px;
+    font-weight: 400;
+}
+.active_star {
+    color: #FFC107 !important;
+  }
+  .ratingStar i {
+    color: #d8d8d8;
+    font-size: 46px;
+    align-items: center;
+    justify-content: space-evenly;
+    cursor: pointer;
+  }
+.starRateicon{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 20px 20px;
+}
+.starRateicon svg{
+    cursor: pointer;
+    fill: #373857;
+
+}
+/* .starRateicon_hover:hover{
+    fill: red;
+} */
+.rateCount{
+    color: #99A0B0;
+    font-size: 20px;
+    font-weight: 400;
+}
+.irpfeedBackReactionBtn{
+    margin-top: 30px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: flex-end;
+}
+.irpfeedBackReactionBtn button{
+    width: 140px;
+    height: 50px;
+    color: #FFF;
+    font-size: 14px;
+    font-weight: 500;
+    border: 0;
+    outline: 0;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+.reactCancelBtn{
+    background: #373857;
+}
+.reactSubmitBtn{
+    background: #28A745;
+}
+.queryDrop{
+    display: none;
+    padding: 0 10px;
+}
+
+
+@media (max-width: 1300px){
+    .irpfeedBack_form_head_span{
+        gap: 45px;
+    }
+    .queryCheckbox{
+        gap: 70px;
+    }
+    .queryAccordi span{
+        width: unset;
+    }
+}
+@media (max-width: 1023px){
+    .irpfeedBackForm{
+        padding: 40px 20px;
+    }
+    .irpfeedBack_form_head{
+        padding: 16px 25px 16px 16px;
+    }
+    .irpfeedBackbdy,.office_survey_bdy{
+        padding: 0 15px;
+        margin-top: 25px;
+    }
+    .queryDetail span{
+        font-size: 15px;
+    }
+    .queryAccordi span{
+        font-size: 13px;
+    }
+    .queryAccordi{
+        padding: 15px;
+    }
+    .irpfeedBack_form_head_span span{
+        font-size: 14px;
+    }
+    .irpfeedBack_form_head_span{
+        gap: 65px;
+    }
+}
+@media (max-width: 767px){
+    .irpfeedFormCls,.officeSurveyFormCls{
+        position: absolute;
+        top: 15px;
+        right: 15px;
+    }
+    .queryCheckbox .queryCheckbox_size{
+        width: 16px !important;
+    }
+    .irpfeedBack_form_head_span{
+        gap: 52px;
+    }
+    .irpDropdown_p{
+        font-size: 16px;
+    }
+    .irpDropdown{
+        margin-top: 20px;
+    }
+    .irpfeedBack_form_head{
+        margin-top: 15px;
+    }
+    .irpfeedBackbdy,.office_survey_bdy{
+        margin-top: 15px;
+    }
+    .irpKnownMonths{
+        width: 75%;
+        padding: 10px;
+    }
+    .irpKnownMonths span{
+        font-size: 14px;
+    }
+    .irpKnowndropdown{
+        min-height: 165px;
+        bottom: -170px;
+    }
+    .irpKnowndropdown li{
+        padding: 12px;
+    }
+    .irpKnowndropdown li{
+        font-size: 14px;
+    }
+    .irpfeedBackReactionBtn button{
+        width: 120px;
+        height: 40px;
+    }
+    .starRateicon{
+        padding: 0 10px;
+        gap: 5px;
+    }
+    .ratingStar{
+        padding-bottom: 10px;
+        padding-top: unset;
+    }
+}
+@media (max-width: 600px){
+    .ratingStar_span{
+        font-size: 14px;
+    }
+    .starRateicon svg{
+        width: 20px;
+        height: 20px;
+    }
+    .rateCount{
+        font-size: 15px;
+    }
+    .irpfeedBack_form_head_span{
+        gap: 30px;
+    }
+    .queryCheckbox{
+        gap: 40px;
+    }
+    .irpfeedBackContent p{
+        font-size: 12px;
+        width: 90%;
+    }
+    .irpfeedBackSubmit {
+        font-size: 15px;
+    }
+    .opinionHeaderText span{
+        font-size: 21px;
+    }
+    .irpfeedBackContent p br{
+        display: none;
+    }
+    .opinionMattersPopupClse{
+        right: 13px;
+        width: 20px;
+    }
+    .queryCheckbox{
+        width: unset;
+    }
+    .queryCheckbox .queryCheckbox_size{
+        width: 15px !important;
+    }
+}
+@media (max-width: 500px){
+    .irpfeedBack_form_head_span{
+        gap: 15px;
+    }
+    .irpfeedBack_form_head_span span{
+        font-size: 12px;
+    }
+    .queryAccordi span{
+        font-size: 11px;
+    }
+    .irpfeedBack_form_head{
+        padding: 14px;
+    }
+    .queryCheckbox{
+        gap: 25px;
+    }
+    .irpfeedBackbdy,.office_survey_bdy{
+        padding: 0 10px;
+    }
+    .irpfeedBackForm{
+        padding: 30px 15px;
+    }
+    .queryDetail span{
+        font-size: 13px;
+    }
+    .queryAccordi{
+        padding: 10px;
+    }
+    
+}

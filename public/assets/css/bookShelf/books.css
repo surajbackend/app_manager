@@ -1,0 +1,1382 @@
+ul, h2, h3, h4, h5, li, span, a, p{
+    margin-top: unset !important;
+    margin-bottom: unset !important;
+}
+a:focus, a:hover{
+    text-decoration: none !important;
+}
+.flex_center_h {
+    display: flex;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+}
+.content-header .breadcrumb{
+    font-size: 13px;
+}
+
+.cust_m_heading {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.commn_book_heading {
+    font-size: 18px;
+    font-weight: 600;
+    color: #373857;
+    margin: 0;
+}
+/* .headingToolTIp{
+    width: auto;
+    visibility: hidden;
+    min-width: 120px;
+    max-width: 300px;
+    text-wrap: wrap;
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px;
+    font-size: 12px;
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+}
+.commn_book_heading:hover .headingToolTIp{
+    visibility: visible;
+}
+.headingToolTIp::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent transparent #000 transparent;
+    -webkit-transform: scaleY(-1);
+    transform: scaleY(-1);
+} */
+
+
+.bookshelf_section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sec_heading {
+    width: 100%;
+    justify-content: space-between;
+    min-height: 48px;
+}
+
+.books_heading {
+    max-width: 230px;
+    width: 100%;
+}
+
+.books_search_sec {
+    width: calc(100% - 250px);
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.books_search {
+    max-width: 300px;
+    width: 100%;
+    height: 42px;
+    position: relative;
+}
+
+.books_search::before {
+    content: "";
+    background-image: url(/assets/img/bookshelf/searchIcon.svg);
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    left: 8px;
+}
+
+.books_search_input {
+    padding: 0 30px;
+    border-radius: 4px;
+    font-size: 12px;
+    border: 1px solid #E6E7EF;
+    width: 100%;
+    height: 100%;
+}
+.books_search_input::placeholder{
+    color: #909090;
+}
+
+/* .books_common_btn {
+    min-width: 150px;
+    padding: 7px 12px;
+    font-size: 14px;
+    text-align: center;
+    outline: none;
+    cursor: pointer;
+    border: none;
+    background: #363D47;
+    color: #FFFFFF;
+    height: 40px;
+}
+.request_Book_btn{
+    min-width: unset;
+    max-width: 150px;
+    width: 100%;
+}
+.request_Book_btn {
+    height: 40px;
+    background: #363D47;
+    color: #FFFFFF;
+} */
+
+button.btn_wt_bg.popUp_btn.save.save_draft.button-main.sm.transparent-btn {
+    width: auto !important;
+}
+
+button.books_common_btn.book_notify_btn.button-main {
+    line-height: 10px;
+}
+
+.bookAlertBox{
+    width: 100%;
+    border: 1px solid #EBEFF0;
+    background: #F7F7F7;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+}
+.reminderSec{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+.bookAlertBox_img{
+    max-width: 74px;
+    height: 96px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+.bookAlertBox_img img{
+    width: 100%;
+}
+.bookAlertBox_details h3{
+    font-size: 18px;
+    font-weight: 600;
+    color: #373857;
+}
+.bookAlertBox_details_span{
+    color: #373857;
+    font-size: 14px;
+    padding: 6px 0;
+}
+.dateNdTIme{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #373857;
+    font-size: 14px;
+}
+.notetext {
+    align-items: flex-start;
+}
+.dateNdTIme span{
+    font-weight: 400;
+}
+.dateNdTIme strong{
+    font-weight: 600;
+}
+.bookAlertBox_btn{
+    all: unset;
+    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid #363D47;
+    font-size: 14px;
+    color: #363D47;
+    max-width: 160px;
+    height: 46px;
+    padding: 0 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cancelBtn{
+    background-color: #000;
+    color: #fff;
+}
+.reservation_popup_btns{
+    padding-bottom: 30px;
+}
+.bookremainingBtn{
+    all: unset;
+    max-width: max-content;
+    padding: 0 12px;
+    width: 100%;
+    height: 40px;
+    color: #fff;
+    border-radius: 20px;
+    background-color: #363D47;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+}
+.booksTypes{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+    flex-wrap: nowrap;
+    padding: 16px 0 10px;
+    overflow-x: auto;
+}
+.booksTypes li button{
+    all: unset;
+    text-wrap: nowrap;
+    border: 1px solid#EBEFF0;
+    color: #99A0B0;
+    border-radius: 4px;
+    text-align: center;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 12px;
+    position: relative;
+    overflow: hidden;
+}
+.booksSuggestFilter{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+    flex-wrap: nowrap;
+    padding: 16px 0 10px;
+    overflow-x: auto;
+}
+.booksSuggestFilter li button{
+    all: unset;
+    text-wrap: nowrap;
+    border: 1px solid#EBEFF0;
+    color: #99A0B0;
+    border-radius: 4px;
+    text-align: center;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 12px;
+}
+.typeActive{
+    color: #fff !important;
+    background-color: #000 !important;
+}
+.termsText a{
+    color: #5556FD;
+}
+.termsText a:hover{
+    color: #5556FD;
+}
+.commentsTOp{
+    all: unset;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #95989D;
+    position: sticky;
+    bottom: 30px;
+    left: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bookes_tabs_list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    padding: 0;
+    list-style: none;
+    max-width: 350px;
+    width: 100%;
+    border: 1px solid #EBEFF0;
+    border-radius: 8px;
+    padding: 6px 8px;
+    background: #F7F7F7;
+    
+}
+.bookes_tabs_list_item{
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.bookes_tabs_list_item a {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 400;
+    color: #373857;
+}
+.bookes_tabs_list_item a:hover{
+    text-decoration: none !important;
+}
+
+.bookes_tabs_list_item.active {
+    background-color: #FFFFFF;
+}
+.bookes_tabs_list_item.active a{
+    font-weight: 500;
+}
+
+.bookes_tab_content {
+    margin-top: 16px;
+}
+
+.bookes_tab_content_item {
+    display: none;
+    list-style: none;
+}
+
+.bookes_tab_content_item.active {
+    display: block;
+    padding-bottom: 10px;
+}
+
+.new_books_list_sec {
+    list-style: none;
+    padding: 0;
+    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+}
+
+.new_books_list_item {
+    border: 1px solid #EBEFF0;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    min-width: 274px;
+    position: relative;
+    overflow: hidden;
+}
+.book_img {
+    padding: 12px 10px;
+    border-radius: 8px 8px 0px 0px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bookPreview{
+    max-width: 100px;
+    height: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    overflow: hidden;
+}
+.bookPreview img{
+    width: 100%;
+    height: 100%;
+}
+.new_books_list_sec>.new_books_list_item:nth-child(7n+1) .book_img {
+    background: linear-gradient(182.33deg, rgba(134, 82, 141, 0.17) 37.71%, rgba(250, 219, 255, 0.07) 88.54%);
+}
+.new_books_list_sec>.new_books_list_item:nth-child(7n+2) .book_img {
+    background: linear-gradient(180deg, #F2FFF7 35.63%, rgba(231, 255, 241, 0.1) 100%);
+}
+
+.new_books_list_sec>.new_books_list_item:nth-child(7n+3) .book_img {
+    background: linear-gradient(180deg, rgba(243, 127, 43, 0.17) 0%, rgba(255, 234, 219, 0.1) 100%);
+
+}
+
+.new_books_list_sec>.new_books_list_item:nth-child(7n+4) .book_img {
+    background: linear-gradient(180deg, rgba(255, 221, 49, 0.17) 0%, rgba(197, 231, 247, 0.1) 100%);
+}
+
+.new_books_list_sec>.new_books_list_item:nth-child(7n+5) .book_img {
+    background: linear-gradient(182.33deg, rgba(229, 168, 62, 0.2) 37.71%, rgba(255, 236, 202, 0.07) 63.89%);
+}
+
+.new_books_list_sec>.new_books_list_item:nth-child(7n+6) .book_img {
+    background: linear-gradient(180deg, rgba(240, 59, 76, 0.2) 0%, rgba(252, 212, 216, 0.1) 100%);
+}
+
+.new_books_list_sec>.new_books_list_item:nth-child(7n+6) .book_img {
+    background: linear-gradient(180deg, rgba(40, 185, 215, 0.17) 0%, rgba(219, 249, 255, 0.1) 100%);
+}
+
+.new_books_list_sec>.new_books_list_item:nth-child(7n+7) .book_img {
+    background: linear-gradient(180deg, rgba(124, 192, 69, 0.2) 0%, rgba(218, 255, 223, 0.1) 100%);
+}
+
+
+.books_popularty {
+    position: absolute;
+    top: 12px;
+    right: 10px;
+    color: #373857 !important;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.popularty_count {
+    font-size: 12px;
+    font-weight: 500;
+    min-width: 8px;
+    color: #373857 !important;
+}
+
+.books_popularty.active .outline {
+    display: none;
+}
+
+.heart_path.filled {
+    display: none;
+}
+
+.books_popularty.active .filled {
+    display: block;
+}
+
+.book_all_details {
+    padding: 12px 12px 16px;
+    width: 100%;
+    display: flex;
+    flex: 1;
+    justify-content: end;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+}
+
+.book_availability {
+    width: fit-content;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-block;
+}
+.withUText{
+    background-color: #FFF9E5;
+    color: #CCA003;
+}
+
+.book_availability.available_text{
+    color: #058821;
+    background: #DFFFE6;
+}
+.book_availability.inQueue{
+    background: #FFF9E5;
+    color: #CCA003;
+}
+
+
+.book_name {
+    white-space: nowrap;
+    max-width: 250px;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    text-transform: capitalize;
+}
+
+.book_authr_name {
+    font-size: 16px;
+    font-weight: 400;
+    color: #909090;
+    white-space: nowrap;
+    max-width: 250px;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    text-transform: capitalize;
+}
+
+.book_rating_review {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #373857;
+    font-size: 14px;
+}
+.book_rating, .book_readed{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+.book_rating svg {
+    width: 18px;
+}
+
+.reg_notify_btns {
+    margin-top: 8px;
+}
+
+.book_register_btn,
+.book_notify_btn,
+.book_interested_btn {
+    height: 36px;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.book_register_btn,
+.book_interested_btn {
+    background: #363D47;
+    color: #FFFFFF;
+}
+.book_register_btn:hover, .book_interested_btn:hover{
+    background-color: #1a1a1a;
+}
+
+.book_notify_btn {
+    background: #FFFFFF;
+    border: 1px solid #363D47;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;    
+    display: none;
+    color: #363D47;
+}
+
+.book_interested_btn .book_interested_mark, .book_notify_btn .book_interested_mark{
+    display: none;
+}
+
+.book_interested_btn.active, .book_notify_btn.active {
+    background: #089D17;
+    color: #ffff;
+    border: 0;
+}
+.books_search .searchBar_close{
+    display: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 8px;
+}
+.books_search.active .searchBar_close{
+    display: block;
+}
+.book_interested_btn.active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.book_interested_btn.active .book_interested_mark, .book_notify_btn.active .book_interested_mark{
+    display: inline-block;
+}
+
+
+/* register books css  */
+
+.reg_books_all_content {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: 40% 58%;
+    gap: 24px;
+}
+
+.reg_booksall_details,
+.reg_books_rev_Rating {
+    padding: 20px 24px;
+    border: 1px solid #EBEFF0;
+    width: 100%;
+    gap: 24px;
+    height: fit-content;
+    margin-bottom: 20px;
+}
+.reg_booksall_details{
+    margin-bottom: unset;
+}
+.rateBox{
+    padding-bottom: unset;
+}
+.reg_books_rev_Rating:nth-of-type(1){
+    padding-bottom: 0;
+}
+.reg_books_rev_Rating h3{
+    color: #373857;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.bookReviewSection{
+    margin-top: 24px;
+    padding: 16px 0;
+    border-bottom: 1px solid#EBEFF0;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.noReviewImage{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+}
+.noReviewImage img{
+    margin-bottom: 30px;
+}
+.noReviewImage h3{
+    font-size: 18px;
+    line-height: 21px;
+    text-transform: capitalize;
+}
+.noReviewImage span{
+    margin-top: 10px !important;
+    width: 80%;
+    font-size: 16px;
+    color: #99A0B0;
+    line-height: 22px;
+    text-align: center;
+}
+.likebtnCount{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+.rateCommentSection{
+    margin-top: 40px;
+    max-height: calc(100vh - 63vh);
+    height: auto;
+    overflow-y: auto;
+    padding-right: 10px;
+    position: relative;
+}
+.rateSecBtnText{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    width: 100%;
+}
+.writeReviewBtn{
+    max-width: 150px;
+    width: 100% !important;
+    height: 48px;
+    border: 1px solid #363D47;
+    padding: 12px 16px;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+.noReviewImage .writeReviewBtn{
+    margin-top: 15px;
+}
+.writeReviewBtn span{
+    color: #363D47 !important;
+    font-size: 14px !important;
+    margin: unset !important;
+}
+.regBooksSec{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+.commentList{
+    margin-bottom: 24px;
+    border-bottom: 1px solid#EBEFF0;
+    padding-bottom: 24px;
+}
+.commentList:nth-of-type(1){
+    margin-top: 24px;
+}
+/* .commentList:nth-of-type(n){
+    margin-bottom: unset;
+} */
+.userDate{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.nameNdReview{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+.profilePic{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.profilePic img{
+    width: 100%;
+}
+.nameStar .rateStarDIv{
+    margin-bottom: unset;
+}
+.nameStar h3{
+    color:  #373857;
+    font-size: 16px;
+    font-weight: 600;
+    padding-bottom: 6px;
+}
+.commentList p{
+    padding-top: 12px;
+    color:  #373857;
+    font-size: 14px;
+}
+.userDate_span{
+    color: #909090;
+    font-size: 12px;
+}
+.nameStar svg{
+    width: 14px;
+    height: 14px;
+}
+.starSide{
+    padding-right: 25px;
+}
+.rateLineSide{
+    width: 100%;
+    padding-left: 25px;
+    border-left: 1px solid #EAEBF1;
+}
+.rateDeatils{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.valueSpanCom_rate{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.valueSpanCom_rate span{
+    color:  #909090;
+    font-size: 12px;
+}
+.lineProg{
+    max-width: 193px;
+    height: 5px;
+    width: 100%;
+    position: relative;
+    overflow: hidden; 
+    border-radius: 5px;
+    background: #D7D7D7;
+}
+.lineProgresBar{
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: width 3s ease; 
+    width: 0%;
+}
+.lineProgresBarCom{
+    background-color: #60AE00;
+}
+.rateStarDIv{
+    display: flex;
+    gap: 6px;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 14px;
+}
+.starSide h3{
+    color:  #373857;
+    font-size: 40px;
+    font-weight: 600;
+}
+.starSide span{
+    color:  #909090;
+    font-size: 14px;
+}
+
+.reg_books_dls_img {
+    width: 100%;
+    position: relative;
+    padding: 10px;
+    background: linear-gradient(180deg, rgba(243, 127, 43, 0.17) 0%, rgba(255, 234, 219, 0.1) 100%);
+    display: flex;
+    justify-content: center;
+}
+.bookPreview_card{
+    max-width: 190px;
+    min-height: 250px;
+    height: auto;
+    width: 100%;
+    overflow: hidden;
+}
+
+.reg_books_dls_img img {
+    width: 100%;
+}
+.bookPages{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.bookPagesPare{
+    border: 1px solid #EAEBF1;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+}
+
+.bookPagesParImg{
+    max-width: 80px;
+    width: 100%;
+    max-height: 120px;
+    min-height: 100px;
+    height: 100%;
+    overflow: hidden;
+}
+.bookPagesParImg img{
+    width: 100%;
+}
+
+.reg_books_other_dls {
+    padding: 11px 12px 11px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.book_readed img {
+    margin-right: 5px;
+}
+.selectionOfBooks{
+    margin: 10px 0;
+}
+.bookOverView{
+    position: relative;
+}
+.bookAuthors{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.abtTheBook{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 50px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+.abtTheBookSec{
+    max-width: 120px;
+    width: 100%;
+    border-right: 1px solid #EBEFF0;
+    padding-right: 3px;
+}
+.abtTheBookSec:last-child {
+    border: none;
+}
+.bookAlign{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: auto;
+}
+.overViewComments{
+    margin-top: 25px;
+    padding: 16px 0;
+    border-bottom: 1px solid #EBEFF0;
+}
+.overViewComments p{
+    margin-top: 12px !important;
+    font-size: 14px;
+    color: #373857;
+    line-height: 21px;
+}
+.abtTheBookSec .popularty_count{
+    font-size: 16px;
+    color: #373857;
+}
+.abtTheBookSec p{
+    font-size: 14px;
+    color: #99A0B0;
+    padding-top: 8px;
+}
+.bookOtherDetails{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 10px;
+    margin-top: 25px;
+    padding-bottom: 16px;
+    align-items: flex-start;
+}
+.bookOtherDetails_sec{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.bookOtherDetails_sec_text span{
+    font-size: 12px;
+    color: #99A0B0;
+    line-height: 14px;
+}
+.bookOtherDetails_sec_text p{
+    font-size: 14px;
+    color: #373857;
+}
+.req_book_duration {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.req_book_duration strong{
+    color: #FF0000;
+    font-size: 14px;
+}
+.req_book_duration h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #373857;
+}
+.req_book_duration h2{
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.req_book_duration span {
+    font-size: 12px;
+    color: #909090;
+}
+
+.books_time_p {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 4px;
+}
+
+.date_input {
+    display: block;
+    width: 100%;
+}
+
+:is(.books_from_time, .books_to_time) .input_label {
+    margin-bottom: 12px;
+    display: inline-block;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 500;
+    color: #373857;
+}
+
+.books_from_time,
+.books_to_time {
+    width: 100%;
+    position: relative;
+}
+
+:is(.books_from_time, .books_to_time) input {
+    width: 100%;
+    outline: none;
+    padding: 14px;
+    border: 1px solid #EBEFF0;
+}
+
+.reg_btn_wrap {
+    width: 100%;
+    text-align: right;
+}
+.reg_btn_wrap button{
+    height: 41px;
+}
+
+button.books_common_btn.bookrequest_btn.btnAnimate {
+    height: 38px;
+    padding: 8px 16px;
+    background: #000;
+    color: white;
+}
+
+:is(.books_from_time, .books_to_time) .cal_svg {
+    position: absolute;
+    right: 10px;
+    bottom: 14px;
+}
+:is(.books_from_time, .books_to_time) .cal_svg img{
+    width: 20px;
+}
+.noResultFound{
+    display: none;
+    height: calc(100vh - 346px);
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.bkshf_emty_wapper{
+    text-align: center;
+}
+.cricle_shelf{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    text-align: center;
+    background: #373857;
+    padding: 20px 0;
+    margin: 0 auto 24px;
+}
+.cricle_shelf img{
+    height: 100%;
+}
+.bkshf_emty_txt{
+    max-width: 54vh;
+    margin: 0 auto;
+}
+.bkshf_emty_txt h4{
+    font-size: 24px;
+    font-weight: 500;
+    padding-bottom: 10px;
+}
+.bkshf_emty_txt p{
+    margin-top: 10px;
+    line-height: 22px;
+    color: #909090;
+    font-size: 16px;
+    font-weight: 400;
+}
+.register_books .bookAlertBox{
+    /* height: 56px; */
+    justify-content: space-between;
+}
+.readedLabel{
+    font-size: 12px;
+    max-width: 100px;
+    height: 19px;
+    background-color: #1967D2;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    color: #fff;
+    position: absolute;
+    z-index: 1;
+    left: -25px;
+    transform: rotate(-45deg);
+    top: 15px;
+}
+.readenText{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #E8F2FF;
+    color: #1967D2;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: fit-content;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+.btnDisable{
+    border: 1px solid #D8D8D8;
+    background-color: #D8D8D8;
+    pointer-events:none;
+}
+.book_redirect_link {
+    cursor: pointer;
+}
+@media(max-width:1150px) and (min-width:1024px){
+    .books_time_p{
+        flex-direction: column;
+        gap: unset;
+    }
+    .books_from_time, .books_to_time{
+        width: 100%;
+    }
+}
+@media (max-width:1023px){
+    .reg_books_dls .book_rating_review{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .reg_books_all_content{
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+    .register_books{
+        max-width: 600px;
+        margin: auto;
+    }
+    .rateCommentSection{
+        height: auto;
+        margin-top: 30px;
+    }
+    .books_heading{
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+    .bookAlertBox_btn{
+        max-width: 120px;
+        height: 35px;
+        font-size: 12px;
+    }
+    .bookAlertBox{
+        padding: 10px;
+    }
+    .bookAlertBox_img{
+        max-width: 70px;
+        height: 90px;
+    }
+    .bookAlertBox_details h3{
+        font-size: 16px;
+    }
+    .bookAlertBox_details_span, .dateNdTIme{
+        font-size: 12px;
+    }
+}
+@media (max-width:767px){
+    .readenText{
+        font-size: 10px;
+    }
+    .abtTheBook{
+        gap: 20px;
+    }
+    .abtTheBookSec{
+        max-width: unset;
+        width: auto;
+        padding-right: 20px;
+    }
+    .abtTheBookSec:last-of-type{
+        border-right: 0;
+    }
+    .bookAlertBox{
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: center;
+    }
+    .books_common_btn{
+        padding: 7px 10px;
+    }
+    .reg_books_all_content{
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+    .bookes_tabs_list{
+        max-width: unset;
+    }
+    .reg_books_dls .book_rating_review{
+        flex-direction: row;
+    }
+    .commn_book_heading{
+        font-size: 16px;
+    }
+    .book_authr_name{
+        font-size: 14px;
+    }
+    .book_rating_review, .books_common_btn, .commentList p{
+        font-size: 12px;
+    }
+    .sec_heading{
+        min-height: unset;
+    }
+    .reg_books_rev_Rating h3, .nameStar h3{
+        font-size: 14px;
+    }
+    .starSide h3{
+        font-size: 34px;
+    }
+    .bookReviewSection{
+        margin-top: unset;
+        gap: 20px;
+    }
+    .starSide{
+        padding-right: 20px;
+    }
+    .rateStarDIv{
+        margin-bottom: 8px;
+    }
+    .starSide span{
+        font-size: 12px;
+        padding-top: 8px;
+    }
+    .userDate_span{
+        font-size: 10px;
+    }
+    .commentList{
+        padding-bottom: 14px;
+    }
+    .commentList:last-of-type{
+        padding-bottom: 10px;
+        margin-bottom: 0;
+    }
+    .reg_booksall_details, .reg_books_rev_Rating{
+        padding: 10px;
+    }
+    .books_time_p{
+        gap: unset;
+    }
+    .inpParPikr{
+        height: 45px;
+    }
+    .inpParPikr input{
+        padding: 8px;
+    }
+    .rateDeatils{
+        gap: 10px;
+    }
+    .bkshf_emty_txt p{
+        font-size: 13px;
+        line-height: unset;
+    }
+    .bkshf_emty_txt h4{
+        font-size: 21px;
+    }
+    .books_search_sec{
+        width: 100%;
+    }
+}
+@media (max-width:600px){
+    .reservation_popup_btns{
+        padding-bottom: 10px;
+    }
+    .dateNdTIme{
+        justify-content: center;
+    }
+    .bookAlertBox{
+        align-items: center;
+        justify-content: center;
+    }
+    .reminderSec{
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .reg_books_all_content, .sec_heading{
+        flex-direction: column;
+    }
+    .sec_heading{
+        align-items: flex-start;
+    }
+    .books_search{
+        max-width: unset;
+    }
+    .bookes_tabs_list_item a{
+        font-size: 12px;
+    }
+}
+@media (max-width:448px){
+    .lineProg{
+        max-width: unset;
+    }
+    .bookReviewSection{
+        flex-direction: column;
+    }
+    .starSide{
+        padding: 0;
+        border: 0;
+    }
+    .bookOtherDetails{
+        grid-template-columns: 1fr;
+    }
+    .bookPages{
+        flex-direction: column;
+    }
+    .reg_books_dls{
+        flex-direction: column;
+        position: relative;
+    }
+    .book_availability{
+        /* position: absolute;
+        top: 3px;
+        right: 3px; */
+        font-size: 10px;
+    }
+    .reg_books_other_dls{
+        padding: 12px 0;
+        align-items: center;
+    }
+    .books_time_p{
+        flex-direction: column;
+    }
+    .bookrequest_btn, .books_from_time, .books_to_time{
+        width: 100%;
+    }
+    .books_search_sec, .bookes_tabs_list{
+        gap: 10px;
+    }
+    .request_Book_btn{
+        max-width: 120px;
+        font-size: 10px;
+    }
+    .books_search_input{
+        font-size: 10px;
+    }
+    .bkshf_emty_wapper{
+        padding-bottom: 20px;
+    }
+}
+@media(max-width:360px){
+    .reminderSec{
+        flex-direction: column;
+    }
+    .bookAlertBox{
+        align-items: center;
+    }
+    .bookAlertBox_details{
+        text-align: center;
+    }
+    .dateNdTIme{
+        justify-content: center;
+    }
+}
+
+.parent_li{
+    display: flex;
+}
+.b_li{
+    margin-right: 5px;
+}
+button.books_common_btn.book_notify_btn{
+    color: #fff;
+    border-color: #089D17;
+    background-color: #089D17;
+}
+button.books_common_btn.book_register_btn.btnDisable {
+    background: #363D47;
+    border-color: #363D47;
+}
+button.books_common_btn.book_notify_btn.book_notify {
+    line-height: 20px;
+    color: #363D47;
+    background-color: #fff;
+    border: 1px solid #363D47;
+}
+
+button.books_common_btn.book_notify_btn.button-main.book_notify {
+    padding: 0;
+}
+button.books_common_btn.book_notify_btn.button-main.book_notify:hover{
+    color: #089D17 !important;
+}

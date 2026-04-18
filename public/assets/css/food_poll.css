@@ -1,0 +1,838 @@
+:root{
+   --fontfamily: 'Inter', sans-serif;
+   --Text-Header: #06072D;
+   --Text-Body: #373857;
+   --Inactive: #99A0B0;
+   --red-color: #FF4142;
+}
+.food_poll_section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-transform: capitalize;
+    /* display: none; */
+}
+.pollClosed{
+    position: relative;
+    height: 700px;
+    background: #F7F7F7;
+}
+.pollClosed_img{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.poll_closed{
+    max-width: 130px;
+    width: 100%;
+}
+
+.paused {
+    animation-play-state: paused;
+}
+.poll_closed_text{
+    color: #373857;
+    text-align: center;
+    font-family: var(--fontfamily);
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 18px;
+}
+.poll_closed_text2{
+    color: var(--Inactive, #99A0B0);
+    font-family: var(--fontfamily);
+    font-size: 18px;
+    font-weight: 400;
+}
+.food_poll_text{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    color: var(--Text-Header);
+    text-align: center;
+    font-family: var(--fontfamily);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+}
+.food_poll_dates, .food_poll_dates_menu{
+    display: flex;
+}
+.food_poll_calen{
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #EAEBF1;
+}
+.poll_date{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.poll_date_text{
+    color: var(--Text-Body);
+    font-family: var(--fontfamily);
+    font-size: 16px;
+    font-weight: 500;
+}
+.poll_date_date{
+    color: var(--Text-Body);
+    font-family: var(--fontfamily);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+.poll_date_date span{
+    color: var(--Inactive);
+    font-family: var(--fontfamily);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+}
+.food_poll_deadline{
+    border: 1px solid #EAEBF1;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    gap: 20px;
+}
+.poll_date_date_left{
+    color: var(--red-color) !important;
+}
+.menu_selcet{
+    color: var(--Text-Header);
+    font-family: var(--fontfamily);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    padding-top: 4px;
+}
+.food_select_day1{
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    border: 2px solid #F7F7F7;
+    background: #F7F7F7;
+    width: 100%;
+}
+.food_breakfast{
+    display: grid;
+    grid-template-columns: 48% 48%;
+    justify-content: space-between;
+    width: 100%;
+}
+.food_breakfast_result{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    width: 100%;
+}
+.mrg_food_side{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+.edit_vote{
+    display: flex;
+    gap: 6px;
+    cursor: pointer;
+}
+.mrg_food{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+    color: var(--Text-Body);
+    font-family: var(--fontfamily);
+    font-size: 16px;
+    font-weight: 500;
+}
+.i_preferd{
+    color: var(--Text-Body);
+    font-family: var(--fontfamily);
+    font-size: 16px;
+    font-weight: 500;   
+}
+.vendor_food_lists{
+    display: flex;
+    width: 100%;
+    padding: 14px 10px;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #EAEBF1;
+    background: #FFF;
+    position: relative;
+    text-transform: capitalize;
+}
+/* .non_vegFoodIcon{
+    display: none;
+} */
+.food_lists option{
+    width: 100%;
+    padding: 14px 10px;
+}
+.result_progress_bar{
+    width: 80%; 
+    position: absolute;
+    left: 0;
+    background: rgba(187, 245, 196, 0.50);
+    animation: 3s progressbar;
+    padding: 25px 0px;
+    height: 100%;
+}
+@keyframes progressbar {
+    0%{
+        width: 5%; background-color: rgba(187, 245, 196, 0.50);
+    }
+    100%{
+        width: 80%; background-color: rgba(187, 245, 196, 0.50);
+    }
+}
+.result_progress_bar2{
+    width: 40%; 
+    position: absolute;
+    left: 0;
+    background: rgba(187, 245, 196, 0.50);
+    animation: 3s progressbar2;
+    padding: 25px 0px;
+    height: 100%;
+}
+@keyframes progressbar2 {
+    0%{
+        width: 5%; background-color: rgba(187, 245, 196, 0.50);
+    }
+    100%{
+        width: 40%; background-color: rgba(187, 245, 196, 0.50);
+    }
+}
+.empFOodOption{
+    width: 100%;
+    position: relative;
+}
+.mealOption svg{
+    position: absolute;
+    right: 15px;
+}
+.mealOption{
+    display: flex;
+    height: 48px;
+    padding: 14px 30px 14px 14px;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #EAEBF1;
+    cursor: pointer;
+    background: #FFF;
+}
+.mealElpsis{
+    color: #373857;
+    width: 100%;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    display: block;
+}
+.foodDropdown_opt{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #FFF;
+    box-shadow: 1px 3px 20px 0px rgba(0, 0, 0, 0.13);
+    display: none;
+    list-style: none;
+    position: absolute;
+    width: 100%;
+    top: 95%;
+    max-height: 350px;
+    overflow-y: auto;
+    z-index: 1;
+    
+}
+.foodDropdown_opt li{
+    display: flex;
+    padding: 14px;
+    align-items: center;
+    gap: 16px;
+    background: #FFF;
+    color: var(--Active, #373857);
+    font-family: var(--font-family);
+    font-size: 14px;
+    font-weight: var(--font-weight400);
+    cursor: pointer;
+}
+.foodDropdown_opt li:hover{
+    background-color: #1967D2;
+    color: #fff;
+}
+.food_lists1{
+    position: relative;
+}
+.food_list_down{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.food_lists1 select{
+    display: flex;
+    width: 100%;
+    padding: 14px 30px 14px 14px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #EAEBF1;
+    background: #FFF;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+.food_lists1 option:first-child{
+    color: var(--Inactive, #99A0B0);
+    
+}
+.food_for_mrg{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.food_result_sec{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 12px;
+}
+.food_result{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.food_select_day2{
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    border: 2px solid #F7F7F7;
+    background: #FFF;
+}
+.days_in_week{
+    color: var(--Text-Header);
+    font-family: var(--fontfamily);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.tick_img_poll{
+    display: none;
+}
+.food_submit_btn{
+    display: flex;
+    gap: 25px;
+    justify-content: end;
+    width: 100%;
+}
+.food_save_btn{
+    display: flex;
+    width: 140px;
+    padding: 15px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: var(--Active, #363636);
+    color: #FFF;
+    font-family: var(--fontfamily);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; 
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+}
+.prefer_mob{
+    display: none;
+}
+.maxi_mob{
+    opacity: 0;
+}
+.poll_result_section{
+    display: none;
+    gap: 20px;
+    flex-direction: column;
+
+}
+.food_menu_section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.disabled{
+    background: yellow;
+}
+.enabled{
+    background: red;
+}
+.food_sub_btn{
+    display: flex;
+    width: 140px;
+    padding: 15px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: #28A745;
+    color: #FFF;
+    font-family: var(--fontfamily);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; 
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+}
+.poll_result{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+}
+.poll_result_p{
+    color: var(--Text-Header, #06072D);
+    font-family: var(--fontfamily);
+    font-size: 18px;
+    font-weight: 500;
+}
+.poll_active_text{
+    color: var(--Active, #363636);
+    font-family: var(--fontfamily);
+    font-size: 16px;
+font-weight: 500;
+}
+.poll_active_text_move{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #363636;
+    font-family: var(--fontfamily);
+    font-size: 16px;
+    font-weight: 500;
+}
+.poll_wave{
+    width: 24px;
+    height: 24px;
+    border-radius: 5px;
+    background-color: #4ECB71;
+    position: relative;
+}
+.line1_wave1{
+    width: 3px;
+    height: 8px;
+    background-color: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 28%;
+    transform: translateX(-50%);
+    animation: 1s move_top infinite;
+}
+@keyframes move_top {
+    0%, 100%{
+        height: 0px;
+    }
+    50%{
+        height: 8px;
+    }
+}
+.line1_wave2{
+    width: 3px;
+    height: 15px;
+    background-color: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: 1s move_top2 infinite;
+}
+@keyframes move_top2 {
+    0%, 100%{
+        height: 0px;
+    }
+    50%{
+        height: 15px;
+    }
+}
+.line1_wave3{
+    width: 3px;
+    height: 8px;
+    background-color: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 70%;
+    transform: translateX(-50%);
+    animation: 1s move_top3 infinite;
+
+}
+@keyframes move_top3 {
+    0%, 100%{
+        height: 8px;
+    }
+    50%{
+        height: 0px;
+    }
+}
+/* popup */
+.poll_guidlines_btn{
+    width: 20px;
+    height: 20px;
+    background: #909090;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup_clse, .poll_guidlines_btn{
+    cursor: pointer;
+}
+#guidlines_popup{
+    display: none;
+    place-items: center;
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.40);
+    backdrop-filter: blur(10px);
+    z-index: 3;
+}
+.poll_guidlines{
+    background-color: #FFF;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    overflow-y: auto;
+    max-height: 80dvh;
+}
+.poll_guidlines_title{
+    display: flex;
+    width: 800px;
+    padding: 0px 0px 16px 0px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #F7F7F7;
+    background: #FFF;
+}
+.poll_guidlines_title_text{
+    color: var(--Text-Header);
+    text-align: center;
+    font-family: var(--fontfamily);
+    font-size: 20px;
+    font-weight: 500;
+}
+.guidlines_notes{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+    width: 100%;
+}
+.weekly_vote{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid #F7F7F7;
+    background: #FFF;
+}
+.guidliness_title{
+    display: flex;
+    width: 100%;
+    padding: 10px;
+    align-items: center;
+    gap: 12px;
+    background: #F7F7F7;
+    color: #06072D;
+    font-family: var(--fontfamily);
+    font-size: 16px;
+    font-weight: 500;
+}
+.giudelenss_comments ol{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    margin-left: 20px;
+    gap: 10px;
+    align-self: stretch;
+    list-style-type: disc;
+    flex: 1 0 0;
+}
+.result_number_progress{
+    color: #06A620;
+    font-family: var(--fontfamily);
+    font-size: 14px;
+    font-weight: 700;
+    text-wrap: nowrap;
+}
+.vendor_food_lists span{
+    flex: 1;
+    display: flex;
+    justify-content: end;
+}
+
+@media (max-width: 1023px) {
+    .food_select_day1, .food_select_day2{
+        padding: 15px;
+    }
+    .food_submit_btn{
+        justify-content: start;
+    }
+    #guidlines_popup{
+        top: 0;
+        left: 0;
+        transform: unset;
+    }
+    .poll_guidlines{
+        width: 95% !important;
+    }
+    .poll_guidlines_title{
+        width: 100%;
+    }
+    .food_poll_dates{
+        display: grid;
+        grid-template-columns: 50% 50%;
+    }
+    .food_poll_dates_menu{
+        display: grid;
+        grid-template-columns: auto;
+    }
+}
+@media (max-width: 767px){
+    .food_breakfast{
+        gap: 20px;
+        grid-template-columns: 100%;
+    }
+    .poll_guidlines{
+        max-height: unset;
+        height: 100vh;
+        width: 100% !important;
+    }
+    .food_poll_text{
+        font-size: 18px;
+    }
+    .poll_date_text{
+        font-size: 14px;
+    }
+    .poll_date_date span{
+        font-size: 12px;
+    }
+    .menu_selcet{
+        font-size: 16px;
+    }
+    .days_in_week{
+        font-size: 16px;
+    }
+    .mrg_food{
+        font-size: 15px;
+    }
+    .food_lists select{
+        font-size: 13px;
+    }
+    .poll_date{
+        align-items: flex-start;
+    }
+    .food_poll_calen, .food_poll_deadline{
+        padding: 12px;
+    }
+    .food_poll_deadline, .food_poll_calen{
+        gap: 12px;
+    }
+    .food_breakfast_result{
+        flex-direction: column;
+    }
+    .maxi_mob{
+        opacity: 1;
+    }
+    .prefer_mob{
+        display: block;
+    }
+    .food_menu_section{
+        gap: 16px;
+    }
+    .poll_result_section{
+        gap: 16px;
+    }
+    .poll_active_text_move{
+        opacity: 0;
+    }
+    .poll_result_p{
+        font-size: 16px;
+    }
+    .result_number_progress{
+        font-size: 13px;
+    }
+    .tick_img_poll{
+        width: 18px;
+        height: 18px;
+    }
+}
+@media (max-width: 580px){
+    .poll_date_date{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .poll_date_date_menu{
+        flex-direction: row !important;
+    }
+    .poll_result_p{
+        font-size: 14px;
+    }
+    .poll_guidlines{
+        width: 100% !important;
+    }
+    .poll_guidlines_title_text{
+        font-size: 16px;
+    }
+    .popup_clse{
+        width: 24px;
+        height: 24px;
+    }
+    .guidliness_title span img{
+        width: 20px;
+        height: 20px;
+    }
+    .guidliness_title{
+        font-size: 14px;
+    }
+    .giudelenss_comments ol{
+        font-size: 11px;
+    }
+    .poll_guidlines{
+        padding: 20px 10px;
+    }
+    .edit_vote_text{
+        display: none;
+    }
+    .food_poll_calen svg, .food_poll_deadline svg, .edit_vote span img{
+        width: 16px;
+        height: 16px;   
+    }
+    .food_select_day1, .food_select_day2{
+        padding: 14px 10px;
+    }
+    .food_poll_section{
+        gap: 16px;
+    }
+    .mrg_food span img{
+        width: 14px;
+        height: 14px;
+    }
+    .poll_guidlines_btn{
+        width: 14px;
+        height: 14px;
+        border-radius: 14px;
+        font-size: 11px;
+    
+    }
+    .tick_img_poll{
+        height: 16px;
+        width: 16px;
+    }
+    .poll_closed_text{
+        font-size: 20px;
+    }
+    .poll_closed_text2{
+        font-size: 14px;
+    }
+}
+@media (max-width: 450px){
+    .food_poll_text{
+        font-size: 16px;
+    }
+    .poll_date_text{
+        font-size: 12px;
+    }
+    .poll_date_date{
+        font-size: 10px;
+    }
+    .poll_date_date span{
+        font-size: 10px;
+    }
+    .menu_selcet{
+        font-size: 14px;
+    }
+    .days_in_week{
+        font-size: 14px;
+    }
+    .mrg_food{
+        font-size: 12px;
+    }
+    .food_lists select{
+        font-size: 11px;
+    }
+    .food_save_btn, .food_sub_btn{
+        width: 120px;
+        padding: 10px;
+        font-size: 12px;
+    }
+    .days_in_week{
+        font-size: 14px;
+    }
+    .i_preferd{
+        font-size: 12px;
+    }
+    .vendor_food_lists p{
+        font-size: 11px;
+    }
+    .vendor_food_lists span img{
+        height: 16px ;
+        width: 16px;
+    }
+    .vendor_food_lists{
+        padding: 10px;
+    }
+    .result_progress_bar2, .result_progress_bar{
+        padding: 20px;
+    }
+    .result_number_progress{
+        font-size: 11px;
+    }
+    
+}
+@media(max-width: 380px){
+    .pollClosed{
+        height: 575px;
+    }
+    .pollClosed_img{
+        transform: translate(-45%, -50%);
+    }
+}
+@media(max-width: 350px){
+    .poll_date_text{
+        font-size: 10px;
+    }
+    .food_poll_calen, .food_poll_deadline{
+        padding: 10px;
+    }
+}

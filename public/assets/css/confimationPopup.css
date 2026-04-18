@@ -1,0 +1,86 @@
+.popupOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(7, 7, 7, 0.69);
+    overflow: hidden;
+    z-index: 9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popupContainer {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 1.5em 1em 2em;
+    max-width: 554px;
+    width: 100%;
+    /* max-height: 222px; */
+    height: auto;
+    width: 90%;
+    margin: auto;
+    font-size: 16px;
+}
+.confirmationHeader {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    border-bottom: 1px solid #000;
+}
+.confirmationHeader p {
+    text-align: center;
+    padding-bottom: 10px;
+    width: 100%;
+    font-family: 'Poppins';
+    font-size: 1em;
+    font-weight: 500;
+}
+.confirmationContainer {
+    padding: 1.5em 2em .2em;
+}
+.popMsg {
+    text-align: center !important;
+    font-family: 'Poppins' !important;
+    font-size: 1em !important;
+    font-weight: 500 !important;
+}
+.confimationBtns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 1em;
+}
+.confirmBtn {
+    height: 40px;
+    min-width: 100px;
+    width: 50%;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 14px;
+}
+.clsPopup {
+    background-color: #000;
+    color: #fff;
+}
+.moveToviewList {
+    border: 1px solid #000;
+}
+@media(max-width:768px) {
+    .popupContainer {
+        font-size: 14px;
+    }
+    .confirmBtn {
+        font-size: 12px;
+    }
+}
+@media(max-width:360px) {
+    .confirmationContainer {
+        padding: 1.5em 0em .2em;
+    }
+}

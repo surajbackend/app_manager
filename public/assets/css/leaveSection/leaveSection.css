@@ -1,0 +1,237 @@
+.sw-layout-content{
+    height: 100vh;
+}
+.leaveSection{
+    width: 100%;
+    max-width: unset !important;
+}
+.leaveFormssect{
+    display: flex;
+    width: 100%;
+    gap: 30px;
+}
+.leaveFormssect .empInputDeatils{
+    /* max-width: 685px; */
+    width: 100%;
+}
+.leaveDetailsSec{
+    border-left: 1px solid #DCDCDC;
+    height: calc(100vh - 230px);
+    padding: 0 30px;
+    overflow-y: auto;
+    max-width: 470px;
+    width: 80%;
+}
+.leaveReasonbox{
+    min-height: 90px;
+    max-height: 92px;
+}
+.leaveDetailsSec h3{
+    color: #06072D;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+label{
+    margin-bottom: unset;
+}
+.leaveType{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+.leaveTypeMode input{
+    width: 20px;
+    height: 20px;
+}
+
+.leaveTypeMode{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.leaveBalanceBox{
+    width: 100%;
+    border: 1px solid #E4E4E4;
+    padding: 10px 20px;
+    border-collapse: unset;
+    font-size: 14px;
+}
+.leaveBalanceBox tr{
+    height: 40px;
+}
+.leaveBalanceBox th{
+    color: #99A0B0;
+    font-weight: 400;
+}
+.leaveCat{
+    color: #373857;
+    font-weight: 500;
+}
+.leaveCat b{
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #373857;
+}
+.leaveapplie{
+    font-size: 14px;
+    color: #373857;
+    font-weight: 400;
+}
+.leaveBalan{
+    color: #1A51D7;
+    font-weight: 500;
+}
+.secGap{
+    margin: 24px 0 16px 0;
+}
+.policySec{
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+.policySec h3{
+    margin: 0;
+}
+.policySec span{
+    color: #99A0B0;
+    font-size: 16px;
+    font-weight: 500;
+    flex: 1;
+}
+.policySec a span{
+    color: #5556FD !important;
+    font-size: 12px;
+    font-weight: 400;
+}
+.leaveCountBox_pare{
+    gap: 16px;
+}
+.leaveCountBox{
+    background: #F7F7F7;
+    padding: 8px 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 12px;
+}
+.leaveCountBox span:nth-of-type(1){
+    color: #373857;
+    font-size: 14px;
+    font-weight: 400;
+}
+.leaveCountBox span:nth-of-type(2){
+    color: #99A0B0;
+    font-size: 14px;
+    font-weight: 500;
+}
+.leaveDates{
+    margin-top: 24px;
+    border-top: 1px solid #DCDCDC;
+    border-bottom: 1px solid #DCDCDC;
+    background: #FFF;
+    width: 100%;
+}
+.leaveDates th{
+    background: #363D47;
+    padding: 12px 16px;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.leaveDatesCOn{
+    border-bottom: 1px solid #EBEBEB;
+    height: 40px;
+}
+.leaveDatesCOn:last-child{
+    border: 0;
+}
+.leaveDatesCOn td{
+    color: #373857;
+    font-weight: 400;
+}
+.leaveDatesCOn td:nth-of-type(1){
+    color: #99A0B0;
+    font-size: 12px;
+    font-weight: 500;
+    padding-left: 16px;
+    border-left: 1px solid #DCDCDC;
+}
+.leaveDatesCOn td:nth-of-type(3){
+    border-right: 1px solid #DCDCDC;
+    font-weight: 500;
+    padding-right: 16px;
+    font-size: 12px;
+}
+@media(max-width: 1440px){
+    .leaveFormssect .empInputDeatils{
+        max-width: 685px;
+        width: 100%;
+    }
+    .leaveDetailsSec{
+        max-width: 470px;
+        width: 100%;
+    }
+}
+@media(max-width: 1200px){
+    .leaveDetailsSec{
+        padding-left: 30px;
+    }
+    .leaveFormssect{
+        gap: 40px;
+    }
+}
+@media(max-width: 1023px){
+    .leaveSection{
+        max-width: 600px;
+        margin: auto;
+    }
+    .leaveFormssect{
+        margin: auto;
+        flex-direction: column;
+        max-width: 600px;
+    }
+    .empInputDeatils, .leaveBalanceBox{
+        max-width: unset !important;
+    }
+    .leaveBalanceBox{
+        width: 100%;
+    }
+    .leaveDetailsSec{
+        max-width: unset;
+        width: 100%;
+        border: 0;
+        padding-left: 0;
+        height: 100%;
+        overflow-y: unset;
+        padding-bottom: 20px;
+    }
+}
+@media(max-width: 600px){
+    .leaveCountBox{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        height: 45px;
+    }
+    .leaveDetailsSec h3, .policySec span, .leaveDates th{
+        font-size: 14px;
+    }
+    .leaveDatesCOn td{
+        font-size: 12px;
+    }
+    .leavecard-header{
+        padding: unset;
+    }
+    .empInputDeatilsBody .card-body{
+        padding: unset;
+    }
+    .sw-layout-content{
+        height: 100%;
+    }
+  
+}

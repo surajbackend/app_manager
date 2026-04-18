@@ -1,0 +1,904 @@
+.feedBackUserSec{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.mobileScroll{
+    overflow: auto hidden;
+    width: 100%;
+}
+.feedBackHeader{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    color: #373857;
+    font-family: Inter;
+    font-size: clamp(8px, 4vw, 12px);
+    font-weight: 400;
+}
+
+.feedBackUserSec_filtbtn{
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+.filt_modeswitch{
+    width: 42px;
+    height: 12px;
+    background: #595d69;
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    margin: 0 10px;
+    transition: all 1s;
+}
+.filt_modeswitch_switch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-transform: translateX(-14%);
+    transform: translateX(-14%);
+    height: 26px;
+    width: 26px;
+    background: #d8831b;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    -webkit-box-shadow: 0 0 10px 0 rgb(0 0 0 / 40%);
+    box-shadow: 0 0 10px 0 rgb(0 0 0 / 40%);
+    font-size: 14px;
+    color: #fff;
+    -webkit-transition: all 1s;
+    transition: all 1s;
+    cursor: pointer;
+}
+.filt_modeswitch_switch:before {
+    content: "";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    border: none;
+    height: 26px;
+    width: 26px;
+    line-height: 26px;
+    text-align: center;
+    display: block;
+}
+.filt_modeswitch_switch_filter h5{
+    margin: 0;
+}
+.filt_modeswitch_switch_act{
+    transform: translateX(18px) rotate(1turn);
+    background: #0f0f10;
+}
+#filter_filt{
+    margin: 10px 0;
+}
+.feedBackHeader_p{
+    color: #5556FD;
+}
+.tableRateSec{
+    overflow-x: auto;
+    width: 1200px;
+}
+.feedBackDetailsTab{
+    width: 100%;
+    margin-top: 24px;
+}
+.titlFeed{
+    color:  #06072D;
+    font-family: Inter;
+    font-size: clamp(20px, 4vw, 24px);
+    font-weight: 500;
+    margin: 10px 0 !important;
+}
+.viewBtnfeed{
+    background: #17A2B8;
+    width: 65px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFF;
+    font-size: 14px;
+    text-transform: capitalize;
+    font-weight: 500;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+}
+.deadAlertmsg{
+    color: #FF4142;
+    font-family: Inter;
+    font-size: clamp(12px, 4vw, 16px);
+    font-weight: 400;
+}
+.feedBackDetailsTab thead tr{
+    background: #1D2224;
+    height: 58px;
+}
+.feedBackDetailsTab thead tr th{
+    color: #FFF;
+    font-family: Inter;
+    font-size: clamp(10px, 4vw, 14px);
+    font-weight: 500;
+}
+.feedBackDetailsTab thead tr th:nth-of-type(1){
+    padding-left: 12px;
+}
+.feedBackDetailsTabBdy tr{
+    height: 58px;
+}
+
+.feedBackDetailsTabBdy tr td:nth-of-type(1){
+    padding-left: 12px;
+}
+.feedBackDetailsTabBdy tr:nth-of-type(odd){
+    border: 1px solid #F7F7F7;
+    background: #F7F7F7;
+}
+.feedBackDetailsTabBdy tr:nth-of-type(even){
+    border: 1px solid #F7F7F7;
+    background: #FFF;
+}
+.feedBackUserprof{
+    display: grid;
+    grid-template-columns: 60% 35%;
+    gap: 30px;
+    align-items: baseline;
+}
+.currenFeedBack{
+    width: 100%;
+}
+.empDataList{
+    display: flex;
+    padding: 8px 0px;
+    justify-content: space-between;
+    align-items: center;
+}
+.empDataleft{
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.profImag{
+    width: 50px;
+    height: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.prof_text{
+    background: black;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+.profImag img{
+    width: 100%;
+}
+.empNamedeta{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.empNamedeta_nam{
+    color: #06072D;
+    font-size: clamp(18px, 4vw, 20px);
+    font-weight: 600 ;
+}
+.empNamedeta_nam .sts_tooltip{
+    margin-bottom: unset;
+}
+.empNamedeta_emp{
+    color: #99A0B0;
+    font-size: clamp(10px, 4vw, 14px);
+    font-weight: 500;
+    padding-left: 10px;
+}
+.empNamedeta_rol{
+    color: #373857;
+    font-size: clamp(10px, 4vw, 14px);
+    font-weight: 400;
+    width: 100%;
+}
+.rating_over{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.overaRate_p{
+    color: #99A0B0;
+    font-family: Inter;
+    font-size: clamp(10px, 4vw, 14px);
+    font-weight: 600;
+    text-align: center;
+}
+.rating_over_sta, #rating_over_sta_val{
+    color: #373857;
+    font-family: Inter;
+    font-size: 30px;
+    font-weight: 500;
+}
+.rating_over_sta_font{
+    font-size: 16px !important;
+}
+.monOfFee{
+    color: #06072D;
+    font-family: Inter;
+    font-size: clamp(17px, 4vw, 20px);
+    font-weight: 600;
+    padding-top: 30px;
+}
+.rateProv{
+    color: #373857;
+    font-family: Inter;
+    font-size: clamp(10px, 4vw, 14px);
+    font-weight: 400;
+}
+.feedBackColm{
+    padding: 30px 40px;
+    background: #F9F9F9;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+}
+.feedBackColm_text{
+    color: #06072D;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 0 0 20px 5px;
+}
+.rateProgres{
+    width: 100%;
+}
+.feedBackColm_lef{
+    max-width: 320px;
+    width: 100%;
+}
+.tick-slider-label{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.rateValuesNum{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 10px 5px 0;
+}
+.rateProgres{
+    appearance: none;
+    width: 100%;
+    height: 10px;
+    border-radius: 159.711px;
+    background: #f2f2f2;
+    outline: none;
+    padding: 0;
+    margin: 0;
+  }
+.rateProgres::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    opacity: 1;
+    background:#373857;
+    outline: 2px solid #0000001A;
+    box-shadow: 0px 3.16px 6.32px 0px #0000001A;
+    cursor: pointer;
+    transition: background 0.15s ease-in-out;
+}
+.starCountBox{
+    position: relative;
+}
+.starCountBox svg{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 10px;
+}
+.starCountBox_inpu{
+    display: flex;
+    width: 65px;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #efefef;
+    border-radius: 3px;
+    background: #FFF;
+    padding-left: 32px;
+}
+.feedBoxComBox{
+    position: relative;
+}
+.feedBoxComBox_hold{
+    position: absolute;
+    bottom: -22px;
+    right: 0;
+    border: 1px solid #D9DFE7;
+    border-top: 0;
+    color: #99A0B0;
+    font-size: 13px;
+    font-weight: 400;
+    width: 100%;
+    text-align: end;
+    background: #fff;
+    height: 30px;
+    padding: 0 10px;
+
+}
+.feedBoxComBox_text{
+    width: 100%;
+    height: 130px;
+    border: 1px solid #D9DFE7;
+    margin-top: 16px;
+    padding: 10px;
+    font-size: 14px;
+    resize: none;
+}
+.feedBoxComBox_text::placeholder{
+    color: #99A0B0;
+    font-size: 14px;
+    font-weight: 400;
+}
+.feedActionBtns{
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+.noDataFeedText{
+    width: 100%;
+    color: #0000;
+}
+.feedActionBtns button{
+    display: flex;
+    max-width: 192px;
+    width: 100%;
+    height: 50px;
+    border: 0;
+    outline: 0;
+    justify-content: center;
+    align-items: center;
+    color: #FFF;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 3px;
+}
+.feedActionBtns_can{
+    background: #161C2D;
+}
+.feedActionBtns_sub{
+    background: #28A745;
+}
+.lastMonFeedback{
+    border-left: 1px solid #D4D4D4;
+    height: 92.3%;
+    padding-left: 30px;
+}
+.lastMonFeedback .monOfFee{
+    padding-top: 0;
+}
+.previFeedbackSec{
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    height: 70dvh;
+    overflow-y: auto;
+}
+.revieBox{
+    padding: 16px;
+    background: #F9F9F9;
+}
+.montName{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.montName_p{
+    color: #06072D;
+    font-size: 18px;
+    font-weight: 600;
+    padding-bottom: 12px;
+}
+.montName_Sta, .colsecFor_rate{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 16px;
+    color: #373857;
+}
+.colsecFor_rate{
+    justify-content: center;
+}
+.colsecFor_rate span{
+    font-size: 14px;
+    padding-left: 4px;
+}
+.colsecFor_rateSvg{
+    fill: #FF4545;
+    width: 16px;
+    height: 16px;
+}
+.editFeedIcon{
+    cursor: pointer;
+    border-radius: 2px;
+    border: 0.667px solid #7C69EF;
+    padding: 4.668px 5.657px 4.659px 3.67px;
+}
+.revieBox_p{
+    color: #373857;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 5px !important;
+    overflow-x: auto; 
+}
+.revieBox_p::-webkit-scrollbar{
+    width: 2px;
+}
+.reviewRatingDetails{
+    display: none;
+    margin-top: 20px;
+}
+.reviewRatingDetails_act{
+    display: block;
+}
+.progrsRate{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.lineProg{
+    max-width: 193px;
+    height: 5px;
+    width: 100%;
+    position: relative;
+    overflow: hidden; 
+    border-radius: 5px;
+    background: #D7D7D7;
+}
+.lineProgresBar{
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: width 3s ease; 
+    width: 0%;
+}
+.lineProgresBarCom{
+    background-color: #60AE00;
+}
+.lineProgresBarPerf{
+    background-color: #B7DD29;
+}
+.lineProgresBarEffi{
+    background-color: #FFE234;
+}
+.lineProgresBarKnow{
+    background-color: #FFA534;
+}
+.lineProgresBarDis{
+    background-color: #FF4545;
+}
+.montName_Sta_font{
+    font-size: 15px;
+}
+.feedErrorField{
+    max-width: 344px;
+    width: 100%;
+    height: 48px;
+    display: flex;
+    padding: 0 16px;
+    border-radius: 4px;
+    background: #FF4545;
+    box-shadow: 0px 4px 8px 3px rgba(0, 0, 0, 0.15);
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    right: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+}
+.feedErrorField_cls{
+    cursor: pointer;
+}
+
+.revieProg{
+    padding: 5px 0px;
+}
+
+.revieProg_spa{
+    color: #373857;
+    font-size: 15px;
+    font-weight: 500;
+}
+.lesMorBtn{
+    width: 100%;
+    text-align: end;
+    text-decoration: underline;
+    color: #5556FD;
+    font-size: 12px;
+    font-weight: 500;
+    padding-top: 12px;
+    cursor: pointer;
+}
+.revie_p{
+    color: #373857;
+    font-size: 16px;
+    font-weight: 500;
+}
+.feedBackTabs{
+    border-radius: 4px;
+    background: #F2F6FF;
+    padding: 16px 30px;
+    display: flex;
+    align-items: center;
+    display: none;
+}
+.feedBackTabs button{
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background-color: transparent;
+    padding: 13px 16px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 500;
+    color: #161C2D;
+}
+.feedBackTabmob_act{
+    border-radius: 6px;
+    background: #161C2D !important;
+    color: #FFF !important;
+}
+.noFeedBackBox{
+    height: 180px;
+    background: #F9F9F9;
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+.noFeedBackBox img{
+    width: 30vw;
+    max-width: 80px;
+}
+.noFeedBackBox span{
+    color: #373857;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+}
+.rateBasein{
+    display: flex;
+    flex-wrap: wrap;
+}
+.rateBasein .monOfFee_smal{
+    width: 100%;
+}
+.rateBasein .finaRive, .overRalRate{
+    width: 50%;
+    margin-top: 20px;
+}
+.overRalRate_p{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.overRalRate_p_text{
+    font-size: 30px !important;
+} 
+.overRalRate{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.commBox{
+    padding: 16px;
+    width: 100%;
+    background: #F9F9F9;
+    color: #373857;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+}
+.commBox p{
+    word-break: break-word;
+}
+
+.kb_table_container {
+    overflow: auto hidden;
+    width: 100%;
+}
+
+.starIconSvg, #overralStar, .starIconSvgRate{
+    fill: #D4D4D4;
+}
+.colsecFir{
+    min-width: 120px;
+}
+.colsecSe{
+    min-width: 180px;
+}
+.colsecThir{
+    min-width: 150px;
+    text-align: center;
+}
+.colsecFor{
+    min-width: 154px;
+    text-align: center;
+}
+.colsecFiv{
+    min-width: 262px;
+    width: 100%;
+    padding: 10px;
+}
+.colsecSix{
+    min-width: 154px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+}
+.lineProg_dots{
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    align-items: center;
+}
+/* @media(max-width:1400px){
+    .feedBackUserSec{
+        overflow-x: auto;
+    }
+} */
+@media (max-width: 1100px)and (min-width: 1023px){
+    .feedBackUserprof{
+        grid-template-columns: 63% 35%;
+        gap: 15px;
+    }
+    .lastMonFeedback{
+        padding-left: 16px;
+    }
+}
+@media(max-width: 1250px){
+    .feedBackDetailsTab{
+        width: 1200px;
+    }
+}
+@media (max-width: 900px){
+    .lastMonFeedback{
+        display: none;
+    }
+    .feedBackUserprof{
+        grid-template-columns: 1fr;
+    }
+    .lastMonFeedback{
+        border: unset;
+        padding-left: 0;
+        height: 0;
+    }
+
+    .feedBackUserprof .lastMonFeedback{
+        height: auto;
+    }
+    .feedBackTabs{
+        display: flex;
+    }
+    .previFeedbackSec{
+        height: auto;
+    }
+    .colsecFir{
+        min-width: 90px;
+    }
+    .colsecSe{
+        min-width: 144px;
+    }
+    .colsecThir{
+        min-width: 164px;
+        text-align: center;
+    }
+    .colsecFor{
+        min-width: 154px;
+        text-align: center;
+    }
+    .colsecFiv{
+        min-width: 154px;
+        width: 100%;
+    }
+    .colsecSix{
+        min-width: 154px;
+        width: 100%;
+        text-align: center;
+        position: relative;
+    }
+    .feedErrorField{
+        max-width: 280px;
+        left: 50%;
+        transform: translateX(-50%);
+        right: unset;
+    }
+}
+@media(max-width: 600px){
+    .feedBoxComBox_hold{
+        height: 20px;
+        font-size: 11px;
+        width: 100%;
+        bottom: -14px;
+    }
+    .empDataleft{
+        gap: 12px;
+    }
+    .empNamedeta_nam{
+        font-size: 14px;
+    }
+    .empNamedeta_emp, .overaRate_p, .empNamedeta_rol, .rateProv, .feedBoxComBox_text::placeholder{
+        font-size: 12px;
+    }
+    .rating_over_sta, #rating_over_sta_val{
+        font-size: 20px;
+    }
+    .feedBackTabs{
+        padding: 10px;
+    }
+    .feedBackTabs button{
+        padding: 10px 16px;
+    }
+    .monOfFee{
+        padding-top: 15px;
+        font-size: 16px;
+    }
+    .monOfFee_smal{
+        font-size: 14px;
+    }
+    .monOfFee_head{
+        font-size: 18px;
+    }
+    .feedBackColm{
+        padding: 16px 20px;
+    }
+    .feedBackColm_text{
+        font-size: 12px;
+        padding-bottom: 0;
+    }
+    .rateProgres::-webkit-slider-thumb {
+        width: 10px;
+        height: 10px;
+    }
+    .rateProgres{
+        height: 4px;
+    }
+    .rateValuesNum{
+        font-size: 10px;
+    }
+    .starCountBox svg{
+        left: 6px;
+        width: 10px;
+        height: 10px;
+    }
+    .starCountBox_inpu{
+        width: 40px;
+        height: 20px;
+        padding-left: 20px;
+        font-size: 10px;
+    }
+    .feedBoxComBox_text{
+        margin-top: 12px;
+        height: 65px;
+        font-size: 12px;
+    }
+    .feedActionBtns{
+        gap: 15px;
+        margin-top: 30px;
+    }
+    .feedActionBtns button{
+        max-width: unset;
+        font-size: 12px;
+        height: 40px;
+    }
+    .feedBackColm_lef{
+        max-width: 250px;
+    }
+    .feedBackUserprof{
+        gap: 18px;
+    }
+    .previFeedbackSec{
+        margin-top: 10px;
+    }
+    .montName_p{
+        font-size: 16px;
+    }
+    .revie_p{
+        font-size: 14px;
+    }
+    .revieBox{
+        padding: 12px;
+    }
+    .revieBox_p{
+        font-size: 12px;
+    }
+    .empNamedeta_emp{
+     padding-left: 5px;   
+    }
+    .noFeedBackBox{
+        height: 140px;
+    }
+    .noFeedBackBox span{
+        font-size: 12px;
+    }
+    .rateBasein{
+        flex-direction: column;
+        flex-wrap: nowrap;
+        background: #F9F9F9;
+        padding: 12px;
+        margin-top: 12px;
+    }
+    .overRalRate{
+        width: 100%;
+        order: 1;
+    }
+    .finaRive{
+        order: 3;
+        width: 100% !important;
+    }
+    .rateBasein .monOfFee_smal{
+        order: 2;
+        padding-bottom: 5px;
+    }
+    .commBox{
+        font-size: 12px;
+    }
+    .revieProg_spa, .montName_Sta_font{
+        font-size: 12px;
+    }
+    .rateBasein .finaRive, .overRalRate{
+        margin-top: 10px;
+    }
+}
+@media(max-width: 450px){
+    .empNamedeta_nam{
+        max-width: 95px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .feedBackColm_lef{
+        max-width: 200px;
+    }
+    .feedBackColm{
+        padding: 10px;
+    }
+    .feedBoxComBox_text{
+        height: 65px;
+        padding: 5px;
+    }
+    .feedBackTabs button{
+        padding: 10px;
+    }
+    .overaRate_p{
+        font-size: 11px;
+    }
+    .empDataleft{
+        gap: 8px;
+    }
+}

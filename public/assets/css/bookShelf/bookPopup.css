@@ -1,0 +1,904 @@
+.popUp_container,.reservation_popUp_container {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    display: none;
+    font-family: Inter;
+}
+.popup_bg_layer {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    display: none;
+    font-family: Inter;
+}
+.popUp_main {
+    position: relative;
+    width: 90%;
+    max-width: 560px;
+    max-height: 90vh;
+    height: auto;
+    overflow-y: auto;
+    background: #ffffff;
+    z-index: 2;
+    display: none;
+}
+.viewcomt_popUp, #bookReview, #renewForm,.suggestedBookViewPopUp{
+    padding: 24px;
+}
+.bookPopup_pre{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.popUp_reqnwbk {
+    height: auto;
+    padding-bottom: 20px;
+}
+
+.popUp_header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 22px;
+    font-weight: 500;
+    color:#373857;
+    border-bottom: 2px solid #EBEFF0;
+    padding: 14px 24px 14px;
+}
+.popUp_header span{
+    font-weight: 500;
+}
+.reviewBookName{
+    padding: 0 0 16px;
+}
+.reviewBookName span{
+    padding-bottom: 16px;
+}
+.reviewBookName .moreTextH4{
+    text-align: left;
+    padding-bottom: 6px !important;
+}
+.viewcomt_popUp .book_info h4{
+    text-align: left;
+}
+#new-request{
+    padding: 0 24px;
+}
+.popUp_header img{
+    cursor: pointer;
+}
+.popUp_content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 15px 0 0;
+}
+.popup_css{
+    padding: 24px;
+    text-align: justify;
+}
+
+.popUp_infoinpt {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    font-weight: 400;
+    color:  #909090;
+}
+
+.feedback_box {
+    resize: none;
+    padding: 16px 12px;
+    border-radius: 8px;
+    border: 1px solid  #EBEFF0;
+    background:#FFF;
+    cursor: auto;
+    color: black;
+    height: 123px !important;
+    padding: 16px 12px !important;
+}
+.feedback_box::placeholder{
+    color: #909090;
+    font-size: 13px;
+}
+
+
+.popUp_infoinpt label span {
+    color: #FF0000;
+}
+
+.popUp_infoinpt label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #373857 !important;
+    margin-bottom: unset !important;
+}
+.popUp_content .popUp_infoinpt label{
+    color: #909090;
+}
+
+.popUp_info {
+    height: 48px;
+    border: 1px solid  #EBEFF0;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #373857;
+    margin: 8px 0 4px;
+}
+.popUp_info::placeholder{
+    color: #a3a3a3;
+    font-size: 12px;
+}
+
+.infoinpt_wth_img {
+    position: relative;
+}
+
+.infoinpt_img {
+    padding: 14px 38px !important;
+}
+
+.popUP-info {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    cursor: pointer;
+}
+
+.popUP-info p {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.popUP-info p span {
+    color: unset !important;
+}
+#bin_icon {
+    display: none;
+}
+
+button.cancelBtn.popUp_btn.cancelBookReq{
+    background: #363D47;
+}
+
+.popUp_btns {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.popUp_btn {
+    width: 140px;
+    height: 46px;
+    border: none;
+    outline: none;
+    
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.btn_wt_bg.popUp_btn, .popUp_btn {
+    border: 1px solid #363D47;
+    background: #ffffff;
+    color: #363D47;
+}
+
+.btn_drk_bg.popUp_btn {
+    background: #363D47;
+    color: #ffffff;
+}
+.popUp_btn:hover{
+    /* opacity: 0.8; */
+    opacity: 1;
+}
+
+.popUp_infoinpt p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    text-overflow: ellipsis;
+    max-width: 90%;
+    overflow: hidden;
+    font-size: 12px;
+    font-weight: 400;
+    color: #909090;
+}
+
+.bok_demd {
+    padding: 12px;
+    background: var(--Chips-Blue-_-2, #E8F2FF);
+    
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--Base-breadcrumb-blue, #5556FD);
+}
+
+.rating_star {
+    padding-bottom: 24px;
+}
+.popUp_content>.rating_star{
+    padding-bottom: unset;
+}
+
+.rating_star p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.stars_col {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+    align-items: center;
+}
+.read_fedbk_star{
+    margin-top: 5px;
+}
+
+.bok_auth_wapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    position: relative;
+}
+
+.bok_auth_main {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    width: 95%;
+}
+
+.book_cover img {
+    width: auto;
+    height: 88%;
+    box-shadow: 0px 8.49px 33.96px 0px #00000033;
+}
+
+.book_cover {
+    width: 100px;
+    height: 86px;
+    overflow: hidden;
+    border-radius: 3.67px 3.67px 0px 0px;
+    background: linear-gradient(182.33deg, rgba(0, 82, 119, 0.17) 37.71%, rgba(219, 231, 255, 0.07) 88.54%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.book_info {
+    width: 55%;
+    text-align: center;
+}
+.leftTd{
+    width: 100px;
+}
+.authDetails td{
+    vertical-align: baseline;
+    text-align:left
+}
+
+.book_info h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--Text-Primary-Text, #373857);
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+}
+.moreTextH4{
+    padding-bottom: 12px;
+}
+.renwbook_info h4{
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    text-overflow: ellipsis;
+    max-width: 200px;
+    overflow: hidden;
+}
+.bookAuthorName{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.bookIsbn{
+    text-decoration: none;
+}
+.book_info p,
+.bookAuthorName p{
+    font-size: 12px;
+    font-weight: 400;
+    color: #909090;
+}
+.bookAuthorName p{
+    text-align: left;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    text-overflow: ellipsis;
+    max-width: 200px;
+    overflow: hidden;
+}
+.book_info p span,
+.bookAuthorName span {
+    padding: 4px 8px;
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--Chips-Green-_-1, #058821);
+    background: var(--Chips-Green-_-2, #DFFFE6);
+    border-radius: 4px;
+    margin-left: 8px;
+}
+
+.read_fedbk_star img {
+    height: 16px;
+}
+
+.stars_col.read_fedbk_star {
+    gap: 5px;
+}
+
+.given_star {
+    
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--Text-Secondary-color, #909090);
+    margin-left: 8px;
+}
+
+.read_fedbk_comt {
+    font-family: Inter !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    color: var(--Text-Primary-Text, #373857) !important;
+    max-height: 150px;
+    height: 100%;
+    overflow-y: auto !important;
+    margin-top: 5px !important;
+    display: unset !important;
+    max-width: 100% !important;
+
+}
+
+.read_fedbk {
+    font-family: Inter !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    color: var(--Text-Secondary-color, #909090) !important;
+}
+
+.rating_star.read_fedbk_wapper {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--Table-Stroke-2, #E6E7EF);
+}
+
+.renew_note p {
+    font-weight: 400;
+}
+
+.renew_note {
+    display: flex;
+    gap: 6px;
+    padding: 8px 12px;
+    background: var(--Base-Surface, #F7F7F7);
+    
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--Text-Primary-Text, #373857);
+} 
+.renew_note h4{
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.renwbok_auth_main {
+    display: flex;
+    gap: 20px;
+    padding: 16px 8px;
+    border-radius: 4px;
+    border: 1px solid  #EBEFF0;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.16);
+}
+
+.renwbook_info h4 {
+    
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--Text-Primary-Text, #373857);
+    margin-bottom: 6px;
+}
+
+.renwbook_cover {
+    width: 164px !important;
+    height: 143px;
+    border-radius: 6px;
+    padding: 5px;
+    background: linear-gradient(180deg, rgba(243, 127, 43, 0.17) 0%, rgba(255, 234, 219, 0.1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.renwdays_count_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.renwadd_days {
+    margin-top: 12px;
+}
+
+.renwadd_days h4 {
+    
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--Text-Primary-Text, #373857);
+}
+
+.renwdays_count {
+    height: 34px;
+    border-radius: 4px;
+    border: 1px solid  #058821;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 400;
+    color:  #058821;
+    cursor: pointer;
+}
+.renwdays_selected {
+    background: #058821;
+    color: #FFFFFF;
+
+}
+
+.renwbook_cover img {
+    width: 100%;
+}
+
+.renwbook_info {
+    width: 65%;
+}
+
+.delet_img img {
+    height: 68px;
+    object-fit: contain;
+}
+
+.delet_img img.pulse{
+    animation: 3s pulse infinite;
+}
+
+@keyframes pulse{
+    0%, 100%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+}
+
+.delet_img {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--Text-Primary-Text, #373857);
+}
+
+.popUp_btns.popUP_delbtn {
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.delbtn_wt.popUp_btn {
+    border: 1px solid var(--Text-Secondary-color, #909090);
+    color: var(--Text-Secondary-color, #909090);
+    background: #ffffff;
+}
+
+.delbtn_red.popUp_btn {
+    background: var(--Alert-Error, #FF0000);
+    color: #ffffff;
+    border-color: #FF0000;
+}
+
+.delpopUp_content {
+    padding-top: 50px;
+}
+
+.delpopUp_main {
+    padding-bottom: 50px;
+}
+
+.revw_star_active path {
+    fill: #FFCC00;
+    stroke: #FFCC00;
+
+}
+
+.revw_star {
+    cursor: pointer;
+}
+
+.fedbk_close {
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    cursor: pointer;
+}
+.noBooksContnt {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+.no_books .noBooksContnt{
+    gap: unset;
+}
+.no_books .noBooksContnt p{
+    color: #909090;
+    text-align: center;
+    font-size: 16px;
+    padding-top: 10px;
+}
+.no_books_text h3 {
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 500;
+    color: #373857;
+    /* line-height: 29.05px;
+    text-align: center; */
+} 
+
+.no_books_text p {
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 400;
+    color: #909090;
+}
+.no_books{
+    height: calc(100vh - 350px);
+    border: 1px solid #E6E7EF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 540px;
+    margin: auto;
+}
+.noBooksContnt_explore{
+    display: flex;
+    max-width: 150px;
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    justify-content: center;
+    align-items: center;
+    background: #363D47;
+    color:  #FFF;
+    font-size: 14px;
+    margin-top: 24px;
+}
+.tosterMessages{
+    width: 100%;
+    padding: 16px 12px;
+    display: none;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    background:  #FFEAEA;
+    margin: 16px 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+.tosterMessages.tosterMessages_del{
+    background:  #FFEAEA;
+}
+.tosterMessages.tosterMessages_del span{
+    color:  #F00;
+}
+.tosterMessages.tosterMessages_del svg{
+    fill: #FF0000;
+    cursor: pointer;
+}
+.tosterMessages.tosterMessages_suc{
+    background:  #DFFFE6;
+}
+.tosterMessages.tosterMessages_suc span{
+    color:  #089D17;
+}
+.tosterMessages.tosterMessages_suc svg{
+    fill: #058821;
+    cursor: pointer;
+}
+.requestbookPreview{
+    max-height: 450px;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.requestbookPreview img{
+    height: 90%;
+    width: 90%;
+}
+@media screen and (max-width:600px) {
+    .feedback_box{
+        height: 100px !important;
+    }
+    .popup_css{
+        padding: 14px 0 0;
+    }
+    .parent_li{
+        font-size: 13px;
+        line-height: 16px;
+        padding-bottom: 10px !important;
+    }
+    .parent_li:last-of-type{
+        padding-bottom: 0 !important;
+    }
+    .reviewBookName .moreTextH4, .viewcomt_popUp .book_info h4{
+        text-align: center;
+    }
+    .popUp_content{
+        padding: 5px 0;
+    }
+    .popUp_content .popUp_infoinpt{
+        padding: 0;
+    }
+    #bookReview{
+        padding: 20px 0 5px;
+    }
+    .renwadd_days h4{
+        text-align: left;
+    }
+    #renewForm{
+        padding: 0;
+    }
+    .bookAuthorName{
+        margin-top: 5px;
+        justify-content: center;
+    }
+    .renwbok_auth_main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .renwbook_cover {
+        width: 220px !important;
+    }
+
+    .renwbook_info {
+        width: 100%;
+        text-align: center;
+    }
+
+    .renwdays_count_list {
+        justify-content: center;
+    }
+
+    .renwdays_count {
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .popUp_btn {
+        width: 100%;
+        height: 40px;
+    }
+
+    .renwbook_info h4 {
+        max-width: 100%;
+        margin-bottom: 16px;
+    }
+
+    .popUp_header {
+        font-size: 17px;
+        padding: 0 0 14px;
+    }
+    .rating_star.read_fedbk_wapper{
+        padding: 12px 10px;
+    }
+    .popUp_btns {
+        justify-content: center;
+        gap: 10px;
+    }
+    .BTAC_popup .popUp_main{
+        padding: 10px !important;
+    }
+    
+
+    .openedreview {
+        width: 320px;
+        padding: 14px;
+    }
+
+    .bok_auth_wapper {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .bok_auth_main {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .rating_star{
+        text-align: center;
+    }
+    .stars_col{
+        justify-content: center;
+    }
+
+    .book_cover {
+        width: 200px;
+        height: 140px
+    }
+
+    .book_info h4 {
+        font-size: 18px;
+    }
+
+    .book_info p {
+        font-size: 12px;
+    }
+
+    .book_cover img {
+        height: 125px;
+    }
+
+    .fedbk_close {
+        right: -5px;
+        top: -5px;
+    }
+
+    .read_fedbk_comt {
+        font-size: 14px !important;
+    }
+    .popUp_main, .cancelPopup{
+        /* max-width: 100%;
+        height: 100% !important;
+        max-height: 100%;
+        width: 100% !important;
+        padding: 0 !important; */
+        max-width: calc(100% - 5rem);
+        height: auto !important;
+        max-height: 100%;
+        width: 100% !important;
+        padding: 2rem 2rem 3rem 2rem !important;
+    }
+    .popUp_renew, .cancelPopup .popUp_main{
+        width: 90% !important;
+        max-width: 560px;
+        max-height: 90vh;
+        height: auto !important;
+        padding: 10px !important;
+    }
+    .delpopUp_main_2{
+        padding: 15px !important;
+        height: auto !important;
+        width: 95% !important;
+    }
+    .delPopup .popUp_main{
+        padding: 10px;
+    }
+    .popUp_writervw, .popUp_reqnwbk{
+        padding: 10px !important;
+    }
+    .viewcomt_popUp .popUp_infoinpt{
+        gap: 0;
+        padding: 0 10px;
+    }
+    .noBooksContnt br{
+        display: none;
+    }
+    .tosterMessages{
+        font-size: 12px;
+        padding: 12px;
+    }
+    .tosterMessages svg{
+        width: 18px;
+    }
+    .authDetails{
+        margin: auto;
+    }
+    .book_info{
+        width: 100%;
+    }
+    #new-request{
+        padding: 0;
+    }
+}
+@media(max-width:400px){
+    .delet_img{
+        font-size: 16px;
+    }
+    .popUp_content {
+        padding: 15px 0;
+        gap: 10px;
+    }
+    .popUp_header{
+        padding: 5px 0 10px;
+    }
+    .book_cover{
+        width: 100% !important;
+    }
+    .fedbk_close{
+        top: 10px;
+        right: 10px;
+    }
+    .book_info{
+        padding: 1rem;
+    }
+    .book_cover img{
+        height: 70%;
+    }
+}
+
+@media screen and (max-width:380px) {
+    .renwbook_info p {
+        font-size: 12px;
+    }
+
+    .renwbook_info h4 {
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .renwbok_auth_main {
+        gap: 15px;
+    }
+
+    .renew_note {
+        font-size: 10px;
+    }
+
+    .popUp_main.popUp_renew {
+        padding: 14px;
+    }
+}
+
+@media screen and (max-height:850px) {
+    .popUp_btns {
+        margin-top: 10px;
+    }
+}
+
+button#confirmInterest {
+    background: #138713;
+    color: white;
+}

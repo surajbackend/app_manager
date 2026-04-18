@@ -1,0 +1,120 @@
+body {
+    display: flex;
+    justify-content: left;
+}
+
+.sw-layout-content {
+    position: relative;
+    width: calc(100% - 220px);
+    flex-grow: 1;
+    padding: 0 0 2rem 1.5rem;
+    height: calc(100vh - 60px);
+    padding-right: 4px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.sw-layout-header {
+    margin-bottom: 1rem;
+    background-color: #fff;
+    position: -webkit-sticky;
+    position: -moz-sticky;
+    position: -ms-sticky;
+    position: -o-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+
+.sw-layout-content {
+    position: relative;
+    width: calc(100% - 220px);
+    flex-grow: 1;
+    padding: 0 0 2rem 1.5rem;
+    height: calc(100vh - 60px);
+    padding-right: 4px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.sw-layout-header {
+    margin-bottom: 1rem;
+    background-color: #fff;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    z-index: 2;
+}
+
+
+[x-cloak] {
+    display: none !important;
+}
+
+@media (max-width: 1023px) {
+    .sw-layout-content {
+        overflow-x: hidden;
+        padding: 0 1rem 3.5rem !important;
+    }
+
+    body {
+        padding: 0;
+    }
+
+    .sw-nav-bar-container {
+        padding: 0 !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .sw-layout-content {
+        margin: .6rem 0;
+        padding: 0 .6rem 3.5rem;
+    }
+}
+
+@media screen and (max-width: 428px) {}
+
+@supports (-webkit-touch-callout: none) {
+    .sw-layout-content {
+        height: calc(100vh - 100px) !important;
+    }
+}
+
+.sw-nav-bar-container {
+    padding: 15px;
+}
+
+.sw-layout-content {
+    padding: 0 2rem 1.5rem;
+}
+
+.tx-danger {
+    color: #dc3545 !important;
+}
+
+.sw-layout-header {
+    padding: 15px 0 0 0;
+}
+.tabImg { overflow:hidden }
+
+.sidebar_wrapper.custom_class{
+    padding-bottom: 15px;
+}
+
+.sw-nav-bar-container {
+    padding: 15px;
+    height: 100%;
+    padding-bottom: 0;
+}
+
+.sidebar_wrapper .sidebar_nb{
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.sidebar_wrapper.custom_class .sidebar_nb{
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}

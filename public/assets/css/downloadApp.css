@@ -1,0 +1,523 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;700&family=Kufam:wght@900&family=Raleway:wght@300;600;800&family=Rubik&family=Urbanist&display=swap');
+
+#downloadApp_popup,#downloadApp_popup2, .myNestLive_popup{
+    display: none;
+    position: fixed;
+    z-index: 5;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.70);
+    backdrop-filter: blur(7.5px);
+
+}
+.downloadApp_bannerSliderFrame {
+    margin: auto;
+    box-shadow: -3px 11px 17px 3px rgba(245, 133, 133, 0.24);
+    position: relative;
+    background-image: url("../img/downloadApp/downloadAppbanner.svg");
+    max-width: 800px;
+    width: 100%;
+    height: 450px;
+    border-radius: 8px;
+    border: 1px solid #000;
+    box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.25);
+    display: flex;
+    background-color: #FFF;
+}
+
+.downloadApp_bannerSliderFrame:before {
+    content: "";
+    background-image: url("../img/downloadApp/frameBefore.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: -30px;
+    left: -18px;
+    z-index: 2;
+    width: 104px;
+    height: 204px;
+}
+
+.downloadApp_bannerSliderFrame:after {
+    content: "";
+    background-image: url("../img/downloadApp/frameAfter.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    bottom: -30px;
+    right: -18px;
+    z-index: 2;
+    width: 104px;
+    height: 204px;
+}
+.download_app_content{
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    justify-content: center;
+    align-items: center;
+}
+.timesheet_logo{
+    width: 150px;   
+    height: 35px;
+}
+.downloadApp_left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    padding-left: 28px;
+
+}
+.downloadApp_left h3{
+    color: #1B1A18;
+    text-align: center;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%; 
+    font-family: 'Urbanist', sans-serif;
+    padding-top: 10px;
+}
+.downloadApp_left_content{
+    color: #393939;
+    text-align: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 180%;
+    font-family: 'Urbanist', sans-serif;
+}
+.download_option{
+    color: #393939;
+    text-align: center;
+    font-family: 'Urbanist', sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%; 
+    padding-top: 20px;
+}
+.downloadApp_right{
+    position: relative;
+}
+.download_section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-direction: column;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.download_section_btn{
+    display: flex;
+    width: 80px;
+    padding: 4px 6px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 5px;
+    background: #000;
+    color: #FFF;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: uppercase;
+    border: none;
+}
+.downloadApp_clsbtn{
+    height: 24px;
+    width: 24px;
+    border-radius: 24px;
+    background: #000;
+    position: absolute;
+    right: 16px;
+    top: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cross1{
+    display: inline-block;
+  position: absolute;
+  height: 12px;
+  width: 3px;
+  background-color: #FFF;
+  transform: rotate(45deg);
+  cursor: pointer;
+}
+.cross2{
+    display: inline-block;
+  height: 12px;
+  width: 3px;
+  background-color: #fff;
+  transform: rotate(-45deg);
+  cursor: pointer;
+}
+#downloadApp_clsbtn:hover {
+    background: unset;
+    border: 1px solid;
+}
+#downloadApp_clsbtn:hover span{
+    background: #000;
+}
+
+/* Common Popup */
+#comPopup{
+    background: rgba(0, 0, 0, 0.5);
+    height: 100dvh;
+    width: 100%;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9;
+    display: none;
+}
+.cmnPopup{
+    max-width: 554px;
+    width: 100%;
+    max-height: 222px;
+    height: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFF;
+    border-radius: 10px;
+    padding: 20px;
+}
+.cmnPopup p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #373857;
+}
+.btnsPop{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.btnsPop button{
+    outline: 0;
+    max-width: 140px;
+    width: 100%;
+    height: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+    border-radius: 5px;
+}
+.btnsPop button:hover{
+    font-size: 16px;
+}
+.noclikBtn{
+    border: 1px solid #373857;
+    background-color: #FFF;
+    color: #373857;
+}
+.yesclikBtn{
+    background-color: #000;
+    border: 0;
+    color: #fff;
+}
+.popuClsIcon{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+.popuClsIcon{
+    display: none;
+}
+
+
+
+
+/* mynestPopup css */
+
+.myNestWrapper {
+    width: 90%;
+    height: 100%;
+    background: #FEF9EF;
+    max-width: 924px;
+    max-width: 90vh;
+    height: auto;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #121212;
+}
+.myNestLogo{
+    margin-bottom: 16px;
+}
+.myNestLogo img{
+    width: 100%;
+    height: auto;
+}
+.closePopIcon {
+    font-size: 20px;
+    position: absolute;
+    top: 1%;
+    cursor: pointer;
+    text-align: center;
+    color: white;
+    line-height: 2.2;
+    right: 1%;
+    width: 45px;
+    height: 45px;
+    background: #f70b0b;
+    border-radius: 4px 15px 4px 11px !important;
+}
+.myNestPopMbl{
+    width: 80%;
+}
+.myNestLive{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+.myNestTitle h2{
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 43px;
+    color: #121212;
+    margin-bottom: unset;
+}
+.myNestTitle p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.myNestWrapper>p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    text-align: center;
+    padding: 0 4px;
+}
+.bookNote{
+    font-weight: 500;
+    font-size: 16px;
+    color: #121212;
+    line-height: 20px;
+}
+
+.downloadBtns{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 56px;
+}
+.cmnStoreBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0px 4px 24px 0px #0000001A;
+    background: #000000;
+    color: #FFFFFF;
+    border-radius: 8px;
+    border-width: 2px;
+    padding: 7px 13px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    animation: blinkAnim 0.8s infinite ease-in-out;
+}
+.cmnStoreBtn svg{
+    fill: #fff;
+}
+
+.cmnStoreBtn:hover {
+    background: #fff;
+    color: #000;
+    animation: none;
+}
+.cmnStoreBtn:hover.cmnStoreBtn svg{
+    fill: #000;
+} 
+
+@keyframes blinkAnim {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.dwnNote{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+.dwnbtnTitle p{
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 13.04px;
+}
+.dwnbtnTitle span{
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+}
+.myNestMobPic img{
+    width: 100%;
+    height: auto;
+}
+
+
+@media (max-width: 1024px){
+    .myNestTitle h2{
+        font-size: 28px;
+    }
+    .myNestWrapper>p{
+        font-size: 14px;
+    }
+    .dwnbtnTitle span{
+        font-size: 20px;
+    }
+    .downloadBtns{
+        gap: 10px;
+    }
+    .cmnStoreBtn{
+        gap: 6px;
+        padding: 6px 10px;
+    }
+}
+
+
+@media (max-width: 600px){
+    .myNestTitle p{
+        font-size: 14px;
+        line-height: 18px;
+        width: 80%;
+        margin: auto;
+    }
+    .dwnBtnsParent{
+        margin: 24px 0 0;
+    }
+    .cmnPopup{
+        max-width: unset;
+        width: 90%;
+        min-height: 25dvh;
+        height: auto;
+        max-height: unset;
+    }
+    .cmnPopup p{
+        font-size: 17px;
+    }
+
+    .myNestTitle h2{
+        font-size: 22px;
+    }
+    .myNestWrapper>p,
+    .dwnNote{
+        font-size: 12px;
+    }
+    .dwnbtnTitle span{
+        font-size: 16px;
+    }
+    .downloadBtns,
+    .myNestLive{
+        gap: 6px;
+    }
+    .dwnbtnTitle span {
+        line-height: 18.44px;
+    }
+    .cmnStoreBtn img{
+        width: 20px;
+        height: 20px;
+    }
+    .myNestLive img{
+        width: 26px;
+        height: 26px;
+    }
+    .downloadBtns{
+        margin-bottom: 46px;
+        padding: 0 4px;
+    }
+    .bookNote{
+        font-size: 14px;
+    }
+}
+@media (max-width: 450px){
+    .cmnPopup{
+        width: 95%;
+        min-height: 23dvh;
+    }
+    .cmnPopup p{
+        font-size: 15px;
+    }
+    .btnsPop button{
+        max-width: 120px;
+        font-size: 13px;
+    }
+    .btnsPop button{
+        height: 42px;
+    }
+    .cmnPopup{
+        gap: 15px;
+    }
+    .dwnbtnTitle span{
+        font-size: 14px;
+    }
+    .myNestTitle h2{
+        font-size: 18px;
+    }
+    .bookNote{
+        font-size: 11px;
+        line-height: 20px;
+    }
+}
+@media (max-width: 359px){
+    .btnsPop button{
+        max-width: 105px;
+        height: 38px;
+    }
+    .btnsPop{
+        gap: 13px;
+    }
+    .cmnPopup p{
+        font-size: 13px;
+    }
+    .cmnPopup{
+        border-radius: 8px;
+    }
+    .myNestWrapper>p{
+        font-size: 10px;
+    }
+}

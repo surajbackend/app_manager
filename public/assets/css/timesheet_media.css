@@ -1,0 +1,289 @@
+@media only screen and  (max-width: 1430px){
+    .profile{
+        width: 100%;
+    }
+    .referral_tab{
+        width: 100%;
+    }
+    .referral_info{
+        margin: auto;
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 1288px){
+    .referral_details {
+        max-width: 725px;
+        width: 60%;
+        /* max-height: 767px; */
+        height: 100%;
+    }
+    .openings{
+        max-width: 416px;
+    }
+    .insidebox{
+        width: 95%;
+    }
+    .referral_info{
+        margin: auto;
+        width: 100%;
+        gap: 25px;
+    }
+    .scroll{
+        max-width: 577px;
+        width: 100%;
+        /* height: 93%; */
+    }
+    .position_info{
+        gap: 10px;
+    }
+    
+}
+@media only screen and  (max-width: 1023px) {
+    .referralside{
+        margin-left: 0;
+    }
+    .insidebox{
+        padding-bottom: 20px;
+    }
+    .referral_info{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .referral_details{
+        width: 92%;
+        margin: auto;
+        height: 681px;
+        height: 100%;
+    }
+    .openings{
+        width: 92%;
+        margin: auto;
+        /* aspect-ratio: 1/1.29; */
+    }
+    .referral_tab {
+        width: 100%;
+    }
+    .referral_details {
+        width: 100%;
+    }
+    .profile{
+        /* width: 100%; */
+    }
+    .openings{
+        max-width: 725px;
+        width: 100%;
+    }
+    .scroll{
+        max-width: 725px;
+        width: 100%;
+        margin: auto;
+        /* height: 840px; */
+    }
+    ._content{
+        max-width: 640px;
+        width: 100%;
+    }
+    .popup_box{
+        max-width: 640px;
+        width: 100%;
+        max-height: 789px;
+        height: 100%;
+        overflow-y: auto;
+    }
+}
+@media only screen and  (max-width: 650px){
+    .referral_tab p{
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 29px;
+    }
+    .insidebox{
+        width: 95%;
+        gap: 20px;
+    }
+    .inputbox{
+        flex-direction: column;
+    }
+    .referralside{
+        margin-bottom: 0px;
+    }
+    .contact_details1, .contact_details2{
+        max-width: 688px;
+    }
+    #namebox, #numberbox{
+        max-width: 688px;
+        aspect-ratio: 1/0.06;
+    }
+    .role_header h4{
+        font-size: 13px;
+    }
+    .day{
+        font-size: 9px;
+    }
+    .popup_opening_content{
+        align-items: center;
+    }
+    .popup_opening_content img{
+        width: 16.53px;
+        height: 13.63px;
+    }
+    .popup_opening_content p{
+        font-size: 10px;
+    }
+    .qualifications img{
+        width: 16.53px;
+        height: 13.63px;
+    }
+    .qualifications p{
+        font-size: 10px;
+    }
+    .responsibles {
+        padding-top: 12px;
+    }
+    .responsibles h2{
+        font-size: 13px;   
+    }
+    .responsibles p{
+        font-size: 10px;
+    }
+    .qualities li{
+        font-size: 10px;
+        list-style: initial;
+    }
+    .requirements{
+        padding-top: 12px;
+    }
+    .requirements h3{
+        font-size: 13px; 
+    }
+    .popup_box {
+        max-width: 450px;
+        width: 97%;
+        height: 500px;
+        overflow-y: auto;
+    }
+    .jobrole{
+        gap: 10px;
+    }
+    /* .contact_details1, .contact_details2{
+        gap: 10px;
+    } */
+    .submitbtn{
+        width: 110px;
+        height: 36px;
+    }
+
+    .openings small{
+        display: inline-block;
+        margin-top: .5rem;
+    }
+}
+@media only screen and  (max-width: 460px){
+    .qualities{
+        width: 85%;
+    }
+    .position_info_text{
+        font-size: 10px;
+    }
+    .position_info{
+        gap: 10px;
+    }
+    .position_info_text img{
+        width: 12px;
+        height: 12px;
+    }
+    .inputbox{
+        gap: 10px;
+    }
+    .nojob_banner{
+        display: none;
+    }
+    .ani{
+        position: relative;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         flex-direction: column;
+         height: 30%;
+         display: block;
+         margin-bottom: 150px;
+     }
+     .openings_note{
+        font-size: 16px;
+     }
+     .animation_tag{
+        position: relative;
+        width: 90%;
+        display: flex;
+        justify-content: center;
+    }
+     @keyframes swnojob_bannering {
+   0%{
+      transform: rotate(0deg);
+   }
+   25%{
+      transform: rotate(15deg);
+   }
+   50%{
+      transform: rotate(0deg);
+   }
+   75%{
+      transform: rotate(-10deg);
+   }
+   100%{
+      transform: rotate(0deg);
+   }
+}
+}
+@media only screen and  (max-width: 355px){
+    .referral_tab{
+        font-size: 15px;
+    }
+    .text1{
+        font-size: 12px;
+    }
+    #namebox, #numberbox{
+        font-size: 12px;
+    }
+    .btn{
+        max-width: 108px;
+    }
+    .popup_box{
+        max-width: 250px;
+        height: 420px;
+    }
+    .referral_info{
+        gap: 30px;
+    }
+    .openings_contents{
+        width: 97%;
+    }
+    .position_info{
+        display: flex;
+        flex-direction: column;
+    }
+    .fa-solid, .fas{
+        font-size: 10px;
+        color: #363D47;
+    }
+    .popup_opening{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 10px;
+    }
+    .popup_opening_content{
+        gap: 7px;
+        padding-top: 0;
+    }
+    .responsibles h2{
+        padding-bottom: 0;
+    }
+    .referral_tab p{
+        font-size: 18px;
+    }
+    
+}

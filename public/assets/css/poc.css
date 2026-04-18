@@ -1,0 +1,528 @@
+.empContact_container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+}
+
+.empContact_container_text {
+    color: #373857;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.emp_contact_place {
+    display: flex;
+}
+
+.place_of_contact {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border: 1px solid #EAEBF1;
+}
+
+#empl_pg_details {
+    display: none;
+}
+#copied_icon1, #copied_icon2, #copied_icon3, #copied_icon4{
+    display: none;
+}
+#ofc_copy, #pg_copy{
+    justify-content: center;
+}
+
+.place_of_contact_active {
+    background: linear-gradient(90deg, #4B4E5D 0%, #000 100%);
+}
+.text_clr{
+    color: #fff !important;
+}
+
+.place_of_contact span {
+    color: #575D78;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.emplo_ofc_section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.emp_ofc_details {
+    border: 1px solid #EAEBF1;
+    display: flex;
+    padding: 30px 20px;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.emp_ofc_location {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.emp_ofc_location p {
+    color: #99A0B0;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.emp_ofc_location_details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.emp_ofc_adrs {
+    display: grid;
+    grid-template-columns: 12% 88%;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.emp_ofc_name h2 {
+    color: var(--Active, #363636);
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.emp_ofc_name p {
+    color: var(--Inactive, #99A0B0);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.emp_ofc_dir {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.emp_ofc_dir .emp_copy_address {
+    display: flex;
+    padding: 12px 14px;
+    width: 160px;
+    align-items: center;
+    gap: 10px;
+    background: #E8E8E8;
+    border: none;
+    outline: none;
+}
+
+.emp_copy_address p {
+    color: var(--Active, #363636);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+.emp_contact_details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.emp_ofc_contact_details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: nowrap;
+    border-radius: 6px;
+    background: #F7F7F7;
+    align-items: flex-end;
+    align-self: stretch;
+    padding: 20px;
+}
+
+.ofc_emp_name {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    align-self: stretch;
+}
+
+.ofc_emp_name p {
+    color: var(--Active, #363636);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    word-break: break-all;
+}
+
+.ofc_emp_name span {
+    padding: 6px 14px;
+    gap: 10px;
+    border-radius: 2px;
+    background: #FEEBEB;
+    color: #D18081;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 18px;
+    white-space: nowrap;
+}
+
+.ofc_emp_contact {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.ofc_emp_contact img{
+    cursor: pointer;
+}
+.ofc_emp_contact p {
+    color: var(--Inactive, #99A0B0);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 18px;
+}
+
+.ofc_emp_contact p span {
+    color: var(--Active, #363636);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+    padding-left: 6px;
+}
+
+.ofc_contact_person {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact_person_mob {
+    display: flex;
+    padding: 12px 14px;
+    width: 160px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #E8E8E8;
+    border: none;
+    outline: none;
+    background: #336AAB;
+}
+
+.contact_person_mob p {
+    color: var(--White, #FFF);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+.contact_person_slack {
+    display: flex;
+    padding: 12px 14px;
+    width: 160px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #E8E8E8;
+    border: none;
+    outline: none;
+    background: #4A154B;
+}
+
+.contact_person_slack p {
+    color: var(--White, #FFF);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+.contact_person_whatsapp {
+    display: flex;
+    padding: 12px 14px;
+    width: 160px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #E8E8E8;
+    border: none;
+    outline: none;
+    background: #00A884;
+}
+
+.contact_person_whatsapp p {
+    color: var(--White, #FFF);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+.ofc_emp_name_role {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.img_notactive1 {
+    display: none;
+}
+
+.img_active1 {
+    display: block;
+}
+
+.img_notactive2 {
+    display: block;
+}
+
+.img_active2 {
+    display: none;
+}
+
+#poc_details_table{
+    overflow-x: auto;
+    padding: 10px;
+}
+.poc_contentSec{
+    width: 1520px;
+}
+.pocRow{
+    flex-wrap: nowrap;
+    margin: 0;
+    width: 100%;
+}
+.pocRow > div{
+    max-width: unset;
+    flex: unset;
+    padding: 0;
+}
+.pocRow1{
+    width: 130px;
+}
+.pocRow2{
+    width: 250px;
+}
+.pocRow3{
+    width: 400px;
+}
+.poc_contentSec hr{
+    margin: 10px 0;
+}
+@media (max-width: 1420px) {
+    .emp_ofc_contact_details {
+        flex-direction: column;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 1300px) {
+    .emp_ofc_adrs {
+        display: grid;
+        grid-template-columns: 20% 80%;
+    }
+}
+
+@media (max-width: 1023px) {
+    .emp_ofc_adrs {
+        display: grid;
+        grid-template-columns: auto;
+        gap: 14px;
+    }
+
+    .emp_ofc_dir {
+        width: 100%;
+    }
+
+    .emp_ofc_location_details {
+        flex-direction: column;
+    }
+
+    .emp_ofc_contact_details {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: flex-start;
+    }
+
+    .emp_ofc_dir .emp_copy_address {
+        justify-content: center;
+        /* width: 50%; */
+    }
+    .pocRow1{
+        width: 70px;
+    }
+    .pocRow2{
+        width: 170px;
+    }
+    .pocRow3{
+        width: 250px;
+    }
+    .poc_contentSec{
+        width: 1000px;
+    }
+}
+
+@media (max-width: 630px) {
+    .emp_ofc_details {
+        padding: 14px;
+    }
+
+    .emp_ofc_contact_details {
+        padding: 12px 8px;
+    }
+
+    .empContact_container_text {
+        font-size: 14px;
+    }
+
+    .emp_ofc_location p {
+        font-size: 12px;
+    }
+
+    .emp_ofc_name h2 {
+        font-size: 12px;
+    }
+
+    .emp_ofc_name p {
+        font-size: 11px;
+    }
+
+    .emp_copy_address p {
+        font-size: 12px;
+    }
+
+    .ofc_emp_name p {
+        font-size: 12px;
+    }
+
+    .ofc_emp_contact p {
+        font-size: 12px;
+    }
+
+    .contact_person_mob p,
+    .contact_person_slack p,
+    .contact_person_whatsapp p {
+        font-size: 12px;
+    }
+
+    .ofc_emp_contact p span {
+        font-size: 12px;
+    }
+
+    .contact_person_mob,
+    .contact_person_slack,
+    .contact_person_whatsapp {
+        width: 95px;
+        padding: 10px;
+        gap: 5px;
+    }
+
+    .contact_person_mob img,
+    .contact_person_slack img,
+    .contact_person_whatsapp img {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+    }
+
+    .emp_ofc_location img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .emp_copy_address img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .ofc_emp_contact img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .place_of_contact {
+        padding: 10px 12px;
+        align-items: center;
+    }
+
+    .place_of_contact img {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .emp_ofc_dir {
+        gap: 7px;
+        flex-wrap: wrap;
+    }
+
+    .emp_ofc_dir .emp_copy_address {
+        padding: 10px;
+    }
+
+    .emp_ofc_name br {
+        display: none;
+    }
+
+    .emp_ofc_dir .emp_copy_address {
+        max-width: 146px;
+        width: 100%;
+    }
+
+    .emp_ofc_details {
+        padding: 14px 10px;
+    }
+}
+
+@media (max-width: 359px) {
+    .emp_ofc_dir {
+        flex-wrap: wrap;
+    }
+
+    .ofc_emp_name_role {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .ofc_emp_name_role {
+        gap: 5px;
+    }
+
+    .ofc_emp_name {
+        gap: 10px;
+    }
+}

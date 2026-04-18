@@ -1,0 +1,213 @@
+.calenText{
+    color:  #06072D;
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom: 16px;
+}
+button{
+    outline: 0 !important;
+}
+.table-responsive{
+    box-shadow: unset !important;
+    overflow-x: auto;
+}
+.table-responsive ul.nav{
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.02);
+}
+.table{
+    margin-top: 1rem !important;
+}
+.nav-item_list{
+    border: 1px solid #EAEBF1 !important;
+}
+.detailsSvgClr{
+    fill: #373857;
+}
+.lv_req_list .lv_req_list_dot{
+    width: 6px !important;
+    height: 6px !important;
+    border-radius: 50% !important;
+    top: 5px !important;
+    right: 5px !important;
+}
+.calendarText li span{
+    font-size: 12px;
+    text-align: left;
+}
+.lv_req_list{
+    border-right: 1px solid #ddd !important;
+}
+.nav_unord_list{
+    gap: 5px;
+}
+.detailsSvgClr_act{
+    fill: #fff;
+}
+
+/* .nav-link  span{
+    font-size: 16px;
+    font-weight: 500;
+} */
+.li-color{
+    display: flex;
+    flex-direction: row;
+    padding: 6px 8px !important;
+    align-items: center;
+    gap: 15px;
+    border-radius: 50px;
+    background: #F9F9F9;
+}
+.cale_top ul{
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 5px 24px;
+    display: flex;
+    justify-content: start;
+}
+.fc .fc-daygrid-day-frame{
+    min-height: 96%;
+    position: relative;
+    width: 95%;
+    margin: 5px auto;
+    border-radius: 12px;
+    background: #FFF;
+}
+.fc .fc-view-harness{
+    background: #F9F9F9;
+}
+.fc .fc-scrollgrid-liquid{
+    border: unset !important;
+}
+.fc-col-header{
+    background-color: #fff;
+} 
+.fc-theme-standard td, .fc-theme-standard th{
+    border: unset;
+}
+.fc-scrollgrid-sync-table tbody{
+    border-radius: 12px;
+    background: #F9F9F9;
+    padding: 12px ;
+}
+.fc .fc-toolbar.fc-header-toolbar{
+    position: relative;
+}
+.fc-toolbar-title{
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #06072D;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+}
+.fc-button-group{
+    width: 100%;
+}
+.fc-button-group:nth-of-type(1){
+    margin-bottom: 20px;
+}
+.fc-button-group .fc-nextYear-button, .fc-button-group .fc-prevYear-button, .fc-toolbar-chunk .fc-today-button{
+    display: none;
+}
+.fc-button-group .fc-prev-button, .fc-button-group .fc-next-button{
+    border-radius: 50% !important;
+    border: 1px solid #EAEBF1;
+    background: #FFF;
+    flex: unset !important;
+    position: relative;
+    margin-left: unset !important;
+}
+.fc-next-button, .fc-prev-button{
+    padding: unset !important;
+    width: 40px;
+    height: 40px;
+}
+.fc .fc-button .fc-icon{
+    vertical-align: unset !important;
+    transform: translate(-1px, 1px);
+}
+.fc-icon-chevron-right{
+    transform: translate(1px, 1px) !important;
+}
+.fc .fc-button-primary{
+    color: #000;
+}
+.fc .fc-toolbar.fc-header-toolbar{
+    flex-direction: column;
+}
+.fc-toolbar-chunk{
+    width: 40%;
+}
+.fc .fc-button-group{
+    justify-content: space-between;
+}
+.fc .fc-button-primary:hover{
+    background-color: #000 !important;
+    border: 1px solid #EAEBF1 !important;
+    color: #fff !important;
+}
+.fc .fc-daygrid-day-top{
+    flex-direction: row;
+}
+.fc-scrollgrid-sync-inner{
+    text-align: center;
+}
+.fc-theme-standard td{
+    background-color: hsla(0,0%,82%,.3);
+}
+.fc .fc-non-business{
+    background: #fff;
+    border-radius: 12px;
+}
+.fc-daygrid-day-number{
+    color: #6E6EE1;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 4px 4px 4px 10px !important;
+}
+.fc .fc-highlight{
+    border-radius: 10px;
+    border: 1px solid #2563EB;
+    background: #FFF;
+}
+.fc .fc-daygrid-day.fc-day-today{
+    background-color: hsla(0,0%,82%,.3) !important;
+}
+.fc-day-today .fc-daygrid-day-frame{
+    border: 1px solid #2563EB !important;
+}
+.fc .fc-highlight .fc-daygrid-day-number{
+    color: #909090;
+}
+.fc .fc-button-primary{
+    background: unset;
+    border-radius: 4px;
+    border: 1px solid #E5E8EB !important;
+}
+.fc .fc-button-primary:not(:disabled).fc-button-active{
+    border: 1px solid #E5E8EB !important;
+}
+.fc .fc-daygrid-body-balanced .fc-daygrid-day-events{
+    margin: auto;
+    width: 95%;
+}
+@media(max-width: 600px){
+    .fc-toolbar-chunk{
+        width: 100%;
+    }
+    .fc-daygrid-day-number{
+        font-size: 10px;
+    }
+    .fc .fc-toolbar-title {
+        font-size: 1.1rem;
+    }
+    .fc-toolbar-title{
+        top: 10px;
+    }
+    .fc .fc-daygrid-day-frame{
+        border-radius: 6px;
+        margin: 2px auto;
+    }
+}
