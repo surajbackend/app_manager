@@ -8,7 +8,7 @@
     <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap" rel="stylesheet"/>
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <link rel="icon" type="image/png" href="{{ asset('images/mylogo.png') }}" width="500">
+    <link rel="icon" type="image/png" sizes="512x512" href="{{ asset('images/favicon.png') }}">
 
     <style>
         body {

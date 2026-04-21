@@ -14,7 +14,7 @@
 
     <link rel="stylesheet" href="{{ asset('assets/css/login.css') }}">
 
-    <link rel="icon" type="image/png" href="{{ asset('assets/img/primepulse_login/Logo.png') }}">
+    <link rel="icon" type="image/png" sizes="512x512" href="{{ asset('images/favicon.png') }}">
 
     <style>
         body {

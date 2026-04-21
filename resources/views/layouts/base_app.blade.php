@@ -21,7 +21,7 @@
     <meta name="author" content="Mytimesheet">
 
     <!-- Favicon -->
-    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
+    <link rel="icon" type="image/png" sizes="512x512" href="{{ asset('images/favicon.png') }}">
 
     <!-- CSS -->
     <link rel="stylesheet" href="{{ asset('assets/css/loginTime/logintimeSec.css') }}">
